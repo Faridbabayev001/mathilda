@@ -16,7 +16,7 @@ How to use this list:
 - The **animation idea** is only a suggestion; a better idea is welcome.
 - Missing a topic? Add a row in the right section.
 
-**Progress:** 19 / 152
+**Progress:** 45 / 152
 
 ## Contents
 
@@ -64,32 +64,32 @@ Tag: `cəbr`
 
 | | Topic | Title (az) | Slug | Animation idea |
 |---|---|---|---|---|
-| ⬜ | Variables and expressions | Dəyişənlər və ifadələr | `variables-expressions` | a box holding an unknown value |
-| ⬜ | Linear equations | Xətti tənlik | `linear-equations` | a balance: the same step on both sides |
-| ⬜ | Square of a sum | Cəmin kvadratı | `square-of-sum` | a square splits into a², 2ab and b² |
-| ⬜ | Difference of squares | Kvadratlar fərqi | `difference-of-squares` | a cut piece slides to form a rectangle |
-| ⬜ | Cube of a sum | Cəmin kubu | `cube-of-sum` | a cube splits into 8 blocks |
-| ⬜ | Factoring | Vuruqlara ayırma | `factoring` | area tiles arranged into a rectangle |
-| ⬜ | Polynomials | Çoxhədlilər | `polynomials` | the graph gains turns as the degree grows |
-| ⬜ | Coordinate plane | Koordinat müstəvisi | `coordinate-plane` | a point travels to (x, y) |
-| ⬜ | Linear function | Xətti funksiya | `linear-function` | k rotates the line, b shifts it |
-| ⬜ | Systems of linear equations | Xətti tənliklər sistemi | `linear-systems` | two lines: crossing, parallel, the same |
-| ⬜ | Linear inequalities | Xətti bərabərsizliklər | `linear-inequalities` | shaded intervals on the number line |
-| ⬜ | Absolute value | Modul | `absolute-value` | distance to zero; the V-shaped graph |
-| ⬜ | Quadratic function | Kvadrat funksiya | `quadratic-function` | a, b and c move and bend the parabola |
-| ⬜ | Completing the square | Tam kvadrat ayırma | `completing-the-square` | a square with its missing corner filled in |
-| ⬜ | Quadratic equation and the discriminant | Kvadrat tənlik və diskriminant | `discriminant` | the parabola meets the x-axis 2, 1 or 0 times |
-| ⬜ | Vieta's formulas | Viyet teoremi | `vieta-formulas` | the roots move; their sum and product update |
-| ⬜ | Quadratic inequalities | Kvadrat bərabərsizliklər | `quadratic-inequalities` | the parts of the parabola above the axis light up |
-| ⬜ | Transforming graphs | Qrafiklərin çevrilməsi | `graph-transformations` | a graph shifts, stretches and reflects |
-| ⬜ | Inverse function | Tərs funksiya | `inverse-function` | reflection across y = x |
-| ⬜ | Power functions | Qüvvət funksiyası | `power-functions` | the xⁿ family morphing as n changes |
-| ⬜ | Rational exponents | Rasional üstlü qüvvət | `rational-exponents` | roots as fractional powers on the graph |
-| ⬜ | Exponential function | Üstlü funksiya | `exponential-function` | doubling against steady growth |
-| ⬜ | Logarithm | Loqarifm | `logarithm` | the mirror image of the exponential; counting doublings |
-| ⬜ | Properties of logarithms | Loqarifmin xassələri | `logarithm-rules` | a product turns into a sum (slide rule) |
-| ⬜ | Arithmetic progression | Ədədi silsilə | `arithmetic-progression` | Gauss's sum: two staircases form a rectangle |
-| ⬜ | Geometric progression | Həndəsi silsilə | `geometric-progression` | a square halved forever: 1/2 + 1/4 + … = 1 |
+| ✅ | Variables and expressions | Dəyişənlər və ifadələr | `variables-expressions` | a box holding an unknown value |
+| ✅ | Linear equations | Xətti tənlik | `linear-equations` | a balance: the same step on both sides |
+| ✅ | Square of a sum | Cəmin kvadratı | `square-of-sum` | a square splits into a², 2ab and b² |
+| ✅ | Difference of squares | Kvadratlar fərqi | `difference-of-squares` | a cut piece slides to form a rectangle |
+| ✅ | Cube of a sum | Cəmin kubu | `cube-of-sum` | a cube splits into 8 blocks |
+| ✅ | Factoring | Vuruqlara ayırma | `factoring` | area tiles arranged into a rectangle |
+| ✅ | Polynomials | Çoxhədlilər | `polynomials` | the graph gains turns as the degree grows |
+| ✅ | Coordinate plane | Koordinat müstəvisi | `coordinate-plane` | a point travels to (x, y) |
+| ✅ | Linear function | Xətti funksiya | `linear-function` | k rotates the line, b shifts it |
+| ✅ | Systems of linear equations | Xətti tənliklər sistemi | `linear-systems` | two lines: crossing, parallel, the same |
+| ✅ | Linear inequalities | Xətti bərabərsizliklər | `linear-inequalities` | shaded intervals on the number line |
+| ✅ | Absolute value | Modul | `absolute-value` | distance to zero; the V-shaped graph |
+| ✅ | Quadratic function | Kvadrat funksiya | `quadratic-function` | a, b and c move and bend the parabola |
+| ✅ | Completing the square | Tam kvadrat ayırma | `completing-the-square` | a square with its missing corner filled in |
+| ✅ | Quadratic equation and the discriminant | Kvadrat tənlik və diskriminant | `discriminant` | the parabola meets the x-axis 2, 1 or 0 times |
+| ✅ | Vieta's formulas | Viyet teoremi | `vieta-formulas` | the roots move; their sum and product update |
+| ✅ | Quadratic inequalities | Kvadrat bərabərsizliklər | `quadratic-inequalities` | the parts of the parabola above the axis light up |
+| ✅ | Transforming graphs | Qrafiklərin çevrilməsi | `graph-transformations` | a graph shifts, stretches and reflects |
+| ✅ | Inverse function | Tərs funksiya | `inverse-function` | reflection across y = x |
+| ✅ | Power functions | Qüvvət funksiyası | `power-functions` | the xⁿ family morphing as n changes |
+| ✅ | Rational exponents | Rasional üstlü qüvvət | `rational-exponents` | roots as fractional powers on the graph |
+| ✅ | Exponential function | Üstlü funksiya | `exponential-function` | doubling against steady growth |
+| ✅ | Logarithm | Loqarifm | `logarithm` | the mirror image of the exponential; counting doublings |
+| ✅ | Properties of logarithms | Loqarifmin xassələri | `logarithm-rules` | a product turns into a sum (slide rule) |
+| ✅ | Arithmetic progression | Ədədi silsilə | `arithmetic-progression` | Gauss's sum: two staircases form a rectangle |
+| ✅ | Geometric progression | Həndəsi silsilə | `geometric-progression` | a square halved forever: 1/2 + 1/4 + … = 1 |
 
 ## Geometry
 

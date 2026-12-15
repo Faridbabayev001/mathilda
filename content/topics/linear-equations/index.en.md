@@ -1,6 +1,6 @@
 ---
-title: Linear equations
-description: Getting the unknown on its own without tipping the balance
+title: "Linear equations"
+description: "Getting the unknown on its own without tipping the balance"
 tags: [algebra]
 order: 2
 ---

@@ -1,6 +1,6 @@
 ---
-title: Dəyişənlər və ifadələr
-description: Hərf naməlum və ya dəyişən ədədin yerini tutur; ifadə hər qiymət üçün yeni nəticə verir
+title: "Dəyişənlər və ifadələr"
+description: "Hərf naməlum və ya dəyişən ədədin yerini tutur; ifadə hər qiymət üçün yeni nəticə verir"
 tags: [cəbr]
 order: 1
 ---

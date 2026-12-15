@@ -1,6 +1,6 @@
 ---
-title: Square roots
-description: The side of a square with a known area
+title: "Square roots"
+description: "The side of a square with a known area"
 tags: [arithmetic]
 order: 19
 ---

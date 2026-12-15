@@ -1,6 +1,6 @@
 ---
-title: Power functions
-description: The xⁿ family; even and odd powers
+title: "Power functions"
+description: "The xⁿ family; even and odd powers"
 tags: [algebra]
 order: 20
 ---

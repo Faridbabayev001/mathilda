@@ -1,6 +1,6 @@
 ---
-title: Bərabər kəsrlər
-description: Eyni hissə, fərqli yazılış
+title: "Bərabər kəsrlər"
+description: "Eyni hissə, fərqli yazılış"
 tags: [hesab]
 order: 8
 ---

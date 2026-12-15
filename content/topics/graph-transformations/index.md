@@ -1,6 +1,6 @@
 ---
-title: Qrafik çevirmələri
-description: Sürüşdürmə, dartma və əks etdirmə
+title: "Qrafik çevirmələri"
+description: "Sürüşdürmə, dartma və əks etdirmə"
 tags: [cəbr]
 order: 18
 ---

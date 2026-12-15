@@ -1,6 +1,6 @@
 ---
-title: Division with remainder
-description: Sharing equally and seeing what is left over
+title: "Division with remainder"
+description: "Sharing equally and seeing what is left over"
 tags: [arithmetic]
 order: 5
 ---

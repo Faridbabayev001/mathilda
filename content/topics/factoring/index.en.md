@@ -1,6 +1,6 @@
 ---
-title: Factoring
-description: Writing a polynomial as a product; the rectangle model
+title: "Factoring"
+description: "Writing a polynomial as a product; the rectangle model"
 tags: [algebra]
 order: 6
 ---

@@ -1,6 +1,6 @@
 ---
-title: Modul
-description: Ədədin sıfıra qədər məsafəsi; V şəkilli qrafik
+title: "Modul"
+description: "Ədədin sıfıra qədər məsafəsi; V şəkilli qrafik"
 tags: [cəbr]
 order: 12
 ---

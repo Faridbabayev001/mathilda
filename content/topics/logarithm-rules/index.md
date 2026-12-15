@@ -1,6 +1,6 @@
 ---
-title: Loqarifmin xassələri
-description: Hasil cəmə çevrilir; loqarifmik xətkeş
+title: "Loqarifmin xassələri"
+description: "Hasil cəmə çevrilir; loqarifmik xətkeş"
 tags: [cəbr]
 order: 24
 ---

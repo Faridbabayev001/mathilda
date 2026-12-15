@@ -1,6 +1,6 @@
 ---
-title: Arithmetic progression
-description: Gauss's staircase becomes a rectangle
+title: "Arithmetic progression"
+description: "Gauss's staircase becomes a rectangle"
 tags: [algebra]
 order: 25
 ---

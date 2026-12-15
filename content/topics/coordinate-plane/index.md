@@ -1,6 +1,6 @@
 ---
-title: Koordinat müstəvisi
-description: Hər nöqtənin iki ədəddən ibarət ünvanı
+title: "Koordinat müstəvisi"
+description: "Hər nöqtənin iki ədəddən ibarət ünvanı"
 tags: [cəbr]
 order: 8
 ---

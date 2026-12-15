@@ -1,6 +1,6 @@
 ---
-title: Linear function
-description: y = kx + b; k turns the line, b slides it up and down
+title: "Linear function"
+description: "y = kx + b; k turns the line, b slides it up and down"
 tags: [algebra]
 order: 9
 ---

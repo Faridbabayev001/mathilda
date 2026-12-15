@@ -1,6 +1,6 @@
 ---
-title: Ədədlər və mərtəbə vahidləri
-description: Rəqəmin yeri onun qiymətini necə dəyişir
+title: "Ədədlər və mərtəbə vahidləri"
+description: "Rəqəmin yeri onun qiymətini necə dəyişir"
 tags: [hesab]
 order: 1
 ---

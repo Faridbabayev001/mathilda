@@ -1,6 +1,6 @@
 ---
-title: Xətti tənlik
-description: Tərəzi tarazlığını pozmadan naməlumu tək qoymaq
+title: "Xətti tənlik"
+description: "Tərəzi tarazlığını pozmadan naməlumu tək qoymaq"
 tags: [cəbr]
 order: 2
 ---

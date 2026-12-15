@@ -1,6 +1,6 @@
 ---
-title: Quadratic inequalities
-description: The parts of the parabola above the axis
+title: "Quadratic inequalities"
+description: "The parts of the parabola above the axis"
 tags: [algebra]
 order: 17
 ---

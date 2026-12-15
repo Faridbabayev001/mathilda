@@ -1,6 +1,6 @@
 ---
-title: Əməllərin ardıcıllığı
-description: Mötərizə, vurma və bölmə, sonra toplama və çıxma
+title: "Əməllərin ardıcıllığı"
+description: "Mötərizə, vurma və bölmə, sonra toplama və çıxma"
 tags: [hesab]
 order: 6
 ---

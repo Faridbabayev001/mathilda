@@ -1,6 +1,6 @@
 ---
 title: "Vurma: düzbucaqlı massiv"
-description: Vurma eyni ədədin təkrar toplanmasıdır və vuruqların yeri dəyişə bilər
+description: "Vurma eyni ədədin təkrar toplanmasıdır və vuruqların yeri dəyişə bilər"
 tags: [hesab]
 order: 3
 ---

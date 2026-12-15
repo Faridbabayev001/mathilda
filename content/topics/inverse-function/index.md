@@ -1,6 +1,6 @@
 ---
-title: Tərs funksiya
-description: y = x xəttinə görə güzgü əksi
+title: "Tərs funksiya"
+description: "y = x xəttinə görə güzgü əksi"
 tags: [cəbr]
 order: 19
 ---

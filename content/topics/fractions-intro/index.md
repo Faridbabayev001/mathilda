@@ -1,6 +1,6 @@
 ---
-title: Kəsrlərə giriş
-description: Bütövün bərabər hissələri
+title: "Kəsrlərə giriş"
+description: "Bütövün bərabər hissələri"
 tags: [hesab]
 order: 7
 ---

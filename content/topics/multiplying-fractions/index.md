@@ -1,6 +1,6 @@
 ---
-title: Kəsrlərin vurulması
-description: Kəsri kəsrə vurmaq onun bir hissəsini götürməkdir
+title: "Kəsrlərin vurulması"
+description: "Kəsri kəsrə vurmaq onun bir hissəsini götürməkdir"
 tags: [hesab]
 order: 10
 ---

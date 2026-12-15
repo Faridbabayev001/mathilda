@@ -1,6 +1,6 @@
 ---
-title: Absolute value
-description: The distance of a number from zero; a V-shaped graph
+title: "Absolute value"
+description: "The distance of a number from zero; a V-shaped graph"
 tags: [algebra]
 order: 12
 ---

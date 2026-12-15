@@ -1,6 +1,6 @@
 ---
-title: Xətti bərabərsizliklər
-description: Həll bir ədəd deyil, ədəd oxunda bir şüadır
+title: "Xətti bərabərsizliklər"
+description: "Həll bir ədəd deyil, ədəd oxunda bir şüadır"
 tags: [cəbr]
 order: 11
 ---

@@ -1,6 +1,6 @@
 ---
-title: Xətti funksiya
-description: y = kx + b; k xətti döndərir, b onu yuxarı-aşağı sürüşdürür
+title: "Xətti funksiya"
+description: "y = kx + b; k xətti döndərir, b onu yuxarı-aşağı sürüşdürür"
 tags: [cəbr]
 order: 9
 ---

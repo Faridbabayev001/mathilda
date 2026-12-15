@@ -1,6 +1,6 @@
 ---
-title: Systems of linear equations
-description: Two equations, two lines; the solution is where they cross
+title: "Systems of linear equations"
+description: "Two equations, two lines; the solution is where they cross"
 tags: [algebra]
 order: 10
 ---

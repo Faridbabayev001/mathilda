@@ -1,6 +1,6 @@
 ---
-title: Quadratic function
-description: y = ax² + bx + c; how a, b and c change the parabola
+title: "Quadratic function"
+description: "y = ax² + bx + c; how a, b and c change the parabola"
 tags: [algebra]
 order: 13
 ---

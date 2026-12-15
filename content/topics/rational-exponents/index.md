@@ -1,6 +1,6 @@
 ---
-title: Kəsr üstlü qüvvət
-description: Kökləri kəsr qüvvət kimi yazmaq
+title: "Kəsr üstlü qüvvət"
+description: "Kökləri kəsr qüvvət kimi yazmaq"
 tags: [cəbr]
 order: 21
 ---

@@ -1,6 +1,6 @@
 ---
-title: Polynomials
-description: The higher the degree, the more the graph turns
+title: "Polynomials"
+description: "The higher the degree, the more the graph turns"
 tags: [algebra]
 order: 7
 ---

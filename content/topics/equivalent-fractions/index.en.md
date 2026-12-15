@@ -1,6 +1,6 @@
 ---
-title: Equivalent fractions
-description: The same amount, written differently
+title: "Equivalent fractions"
+description: "The same amount, written differently"
 tags: [arithmetic]
 order: 8
 ---

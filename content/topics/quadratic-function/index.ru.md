@@ -1,6 +1,6 @@
 ---
-title: Квадратичная функция
-description: y = ax² + bx + c; как a, b и c меняют параболу
+title: "Квадратичная функция"
+description: "y = ax² + bx + c; как a, b и c меняют параболу"
 tags: [алгебра]
 order: 13
 ---

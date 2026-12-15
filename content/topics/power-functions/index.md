@@ -1,6 +1,6 @@
 ---
-title: Qüvvət funksiyaları
-description: y = xⁿ ailəsi; cüt və tək qüvvətlər
+title: "Qüvvət funksiyaları"
+description: "y = xⁿ ailəsi; cüt və tək qüvvətlər"
 tags: [cəbr]
 order: 20
 ---

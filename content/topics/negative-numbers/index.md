@@ -1,6 +1,6 @@
 ---
-title: Mənfi ədədlər
-description: Sıfırdan kiçik ədədlər və ədəd oxunun sol tərəfi
+title: "Mənfi ədədlər"
+description: "Sıfırdan kiçik ədədlər və ədəd oxunun sol tərəfi"
 tags: [hesab]
 order: 15
 ---

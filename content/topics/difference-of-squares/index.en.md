@@ -1,6 +1,6 @@
 ---
-title: Difference of squares
-description: The shape a² − b² is cut and rearranged into a rectangle
+title: "Difference of squares"
+description: "The shape a² − b² is cut and rearranged into a rectangle"
 tags: [algebra]
 order: 4
 ---

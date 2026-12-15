@@ -1,6 +1,6 @@
 ---
-title: Order of operations
-description: Brackets, then multiplication and division, then addition and subtraction
+title: "Order of operations"
+description: "Brackets, then multiplication and division, then addition and subtraction"
 tags: [arithmetic]
 order: 6
 ---

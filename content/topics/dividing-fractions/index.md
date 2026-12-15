@@ -1,6 +1,6 @@
 ---
-title: Kəsrlərin bölünməsi
-description: Bölmə "neçə dəfə yerləşir?" sualıdır
+title: "Kəsrlərin bölünməsi"
+description: "Bölmə \"neçə dəfə yerləşir?\" sualıdır"
 tags: [hesab]
 order: 11
 ---

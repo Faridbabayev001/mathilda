@@ -1,6 +1,6 @@
 ---
-title: Viyet teoremi
-description: Köklərin cəmi və hasili əmsallarla bağlıdır
+title: "Viyet teoremi"
+description: "Köklərin cəmi və hasili əmsallarla bağlıdır"
 tags: [cəbr]
 order: 16
 ---

@@ -1,6 +1,6 @@
 ---
-title: Yuvarlaqlaşdırma
-description: Ən yaxın onluğa, yüzlüyə doğru
+title: "Yuvarlaqlaşdırma"
+description: "Ən yaxın onluğa, yüzlüyə doğru"
 tags: [hesab]
 order: 17
 ---

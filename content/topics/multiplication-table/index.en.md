@@ -1,6 +1,6 @@
 ---
-title: Patterns in the multiplication table
-description: Knowing half of the table is enough
+title: "Patterns in the multiplication table"
+description: "Knowing half of the table is enough"
 tags: [arithmetic]
 order: 4
 ---

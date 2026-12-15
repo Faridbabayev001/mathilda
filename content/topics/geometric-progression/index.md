@@ -1,6 +1,6 @@
 ---
-title: Həndəsi silsilə
-description: 1/2 + 1/4 + 1/8 + … = 1
+title: "Həndəsi silsilə"
+description: "1/2 + 1/4 + 1/8 + … = 1"
 tags: [cəbr]
 order: 26
 ---

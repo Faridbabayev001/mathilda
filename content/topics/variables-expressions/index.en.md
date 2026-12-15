@@ -1,6 +1,6 @@
 ---
-title: Variables and expressions
-description: A letter stands for an unknown or changing number; an expression gives a result for every value
+title: "Variables and expressions"
+description: "A letter stands for an unknown or changing number; an expression gives a result for every value"
 tags: [algebra]
 order: 1
 ---

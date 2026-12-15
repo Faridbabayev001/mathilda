@@ -1,6 +1,6 @@
 ---
-title: Vieta's formulas
-description: The sum and product of the roots are tied to the coefficients
+title: "Vieta's formulas"
+description: "The sum and product of the roots are tied to the coefficients"
 tags: [algebra]
 order: 16
 ---

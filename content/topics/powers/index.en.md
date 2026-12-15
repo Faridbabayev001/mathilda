@@ -1,6 +1,6 @@
 ---
-title: Powers
-description: Multiplying the same number again and again
+title: "Powers"
+description: "Multiplying the same number again and again"
 tags: [arithmetic]
 order: 18
 ---

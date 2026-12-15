@@ -1,6 +1,6 @@
 ---
-title: Logarithm
-description: How many doublings does it take? The mirror of the exponential
+title: "Logarithm"
+description: "How many doublings does it take? The mirror of the exponential"
 tags: [algebra]
 order: 23
 ---

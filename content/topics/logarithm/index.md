@@ -1,6 +1,6 @@
 ---
-title: Loqarifm
-description: Neçə dəfə ikiqat artırmaq lazımdır? Üstlü funksiyanın güzgüsü
+title: "Loqarifm"
+description: "Neçə dəfə ikiqat artırmaq lazımdır? Üstlü funksiyanın güzgüsü"
 tags: [cəbr]
 order: 23
 ---

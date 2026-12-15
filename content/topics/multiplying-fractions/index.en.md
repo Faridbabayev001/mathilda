@@ -1,6 +1,6 @@
 ---
-title: Multiplying fractions
-description: Multiplying by a fraction takes a part of a part
+title: "Multiplying fractions"
+description: "Multiplying by a fraction takes a part of a part"
 tags: [arithmetic]
 order: 10
 ---

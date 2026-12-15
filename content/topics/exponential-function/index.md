@@ -1,6 +1,6 @@
 ---
-title: Üstlü funksiya
-description: İkiqat artım xətti artımı necə ötüb keçir
+title: "Üstlü funksiya"
+description: "İkiqat artım xətti artımı necə ötüb keçir"
 tags: [cəbr]
 order: 22
 ---

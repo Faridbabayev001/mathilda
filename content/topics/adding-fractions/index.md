@@ -1,6 +1,6 @@
 ---
-title: Kəsrlərin toplanması
-description: Əvvəlcə ortaq məxrəc, sonra toplama
+title: "Kəsrlərin toplanması"
+description: "Əvvəlcə ortaq məxrəc, sonra toplama"
 tags: [hesab]
 order: 9
 ---

@@ -1,6 +1,6 @@
 ---
-title: Multiplication as an array
-description: Multiplication is repeated addition, and the factors can swap places
+title: "Multiplication as an array"
+description: "Multiplication is repeated addition, and the factors can swap places"
 tags: [arithmetic]
 order: 3
 ---

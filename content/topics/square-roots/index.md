@@ -1,6 +1,6 @@
 ---
-title: Kvadrat kök
-description: Sahəsi məlum olan kvadratın tərəfi
+title: "Kvadrat kök"
+description: "Sahəsi məlum olan kvadratın tərəfi"
 tags: [hesab]
 order: 19
 ---

@@ -1,6 +1,6 @@
 ---
-title: Square of a sum
-description: The square (a+b)² splits into four pieces
+title: "Square of a sum"
+description: "The square (a+b)² splits into four pieces"
 tags: [algebra]
 order: 3
 ---

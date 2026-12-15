@@ -1,6 +1,6 @@
 ---
-title: Graph transformations
-description: Shifting, stretching and reflecting
+title: "Graph transformations"
+description: "Shifting, stretching and reflecting"
 tags: [algebra]
 order: 18
 ---

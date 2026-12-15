@@ -1,6 +1,6 @@
 ---
-title: Multiplying negative numbers
-description: Why is a negative times a negative positive?
+title: "Multiplying negative numbers"
+description: "Why is a negative times a negative positive?"
 tags: [arithmetic]
 order: 16
 ---

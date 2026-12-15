@@ -1,6 +1,6 @@
 ---
-title: Counting and place value
-description: How the position of a digit changes its value
+title: "Counting and place value"
+description: "How the position of a digit changes its value"
 tags: [arithmetic]
 order: 1
 ---

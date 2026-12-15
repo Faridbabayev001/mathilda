@@ -1,6 +1,6 @@
 ---
-title: Xətti tənliklər sistemi
-description: İki tənlik, iki xətt; həll onların kəsişmə nöqtəsidir
+title: "Xətti tənliklər sistemi"
+description: "İki tənlik, iki xətt; həll onların kəsişmə nöqtəsidir"
 tags: [cəbr]
 order: 10
 ---

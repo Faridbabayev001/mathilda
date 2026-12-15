@@ -1,6 +1,6 @@
 ---
-title: Completing the square
-description: Filling in the missing corner of a square
+title: "Completing the square"
+description: "Filling in the missing corner of a square"
 tags: [algebra]
 order: 14
 ---

@@ -1,6 +1,6 @@
 ---
-title: Dividing fractions
-description: Division asks "how many times does it fit?"
+title: "Dividing fractions"
+description: "Division asks \"how many times does it fit?\""
 tags: [arithmetic]
 order: 11
 ---

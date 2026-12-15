@@ -1,6 +1,6 @@
 ---
-title: Tam kvadrat ayırma
-description: Kvadratın çatışmayan küncünü tamamlamaq
+title: "Tam kvadrat ayırma"
+description: "Kvadratın çatışmayan küncünü tamamlamaq"
 tags: [cəbr]
 order: 14
 ---

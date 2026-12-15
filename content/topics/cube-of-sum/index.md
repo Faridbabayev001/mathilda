@@ -1,6 +1,6 @@
 ---
-title: Cəmin kubu
-description: (a+b)³ kubu səkkiz bloka ayrılır
+title: "Cəmin kubu"
+description: "(a+b)³ kubu səkkiz bloka ayrılır"
 tags: [cəbr]
 order: 5
 ---

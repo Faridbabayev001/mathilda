@@ -1,6 +1,6 @@
 ---
-title: Mənfi ədədlərin vurulması
-description: Niyə mənfi vurulsun mənfi müsbət olur?
+title: "Mənfi ədədlərin vurulması"
+description: "Niyə mənfi vurulsun mənfi müsbət olur?"
 tags: [hesab]
 order: 16
 ---

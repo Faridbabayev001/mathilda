@@ -1,6 +1,6 @@
 ---
-title: Introduction to fractions
-description: Equal parts of a whole
+title: "Introduction to fractions"
+description: "Equal parts of a whole"
 tags: [arithmetic]
 order: 7
 ---

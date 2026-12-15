@@ -1,6 +1,6 @@
 ---
-title: Ədəd oxunda toplama və çıxma
-description: Toplama sağa, çıxma sola addımlamaqdır
+title: "Ədəd oxunda toplama və çıxma"
+description: "Toplama sağa, çıxma sola addımlamaqdır"
 tags: [hesab]
 order: 2
 ---

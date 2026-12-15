@@ -1,6 +1,6 @@
 ---
-title: Kvadratlar fərqi
-description: a² − b² fiquru kəsilib düzbucaqlıya çevrilir
+title: "Kvadratlar fərqi"
+description: "a² − b² fiquru kəsilib düzbucaqlıya çevrilir"
 tags: [cəbr]
 order: 4
 ---

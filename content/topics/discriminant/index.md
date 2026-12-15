@@ -1,6 +1,6 @@
 ---
-title: Diskriminant
-description: D işarəsi kvadrat tənliyin neçə kökü olduğunu deyir
+title: "Diskriminant"
+description: "D işarəsi kvadrat tənliyin neçə kökü olduğunu deyir"
 tags: [cəbr]
 order: 15
 ---

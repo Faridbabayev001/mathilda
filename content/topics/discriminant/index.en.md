@@ -1,6 +1,6 @@
 ---
-title: Discriminant
-description: The sign of D tells how many roots a quadratic equation has
+title: "Discriminant"
+description: "The sign of D tells how many roots a quadratic equation has"
 tags: [algebra]
 order: 15
 ---

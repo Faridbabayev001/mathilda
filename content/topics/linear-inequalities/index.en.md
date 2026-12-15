@@ -1,6 +1,6 @@
 ---
-title: Linear inequalities
-description: The solution is not one number but a ray on the number line
+title: "Linear inequalities"
+description: "The solution is not one number but a ray on the number line"
 tags: [algebra]
 order: 11
 ---

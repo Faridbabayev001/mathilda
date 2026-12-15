@@ -1,6 +1,6 @@
 ---
-title: Cəmin kvadratı
-description: (a+b)² kvadratı dörd hissəyə bölünür
+title: "Cəmin kvadratı"
+description: "(a+b)² kvadratı dörd hissəyə bölünür"
 tags: [cəbr]
 order: 3
 ---

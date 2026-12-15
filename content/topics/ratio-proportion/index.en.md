@@ -1,6 +1,6 @@
 ---
-title: Ratio and proportion
-description: When two quantities grow together at the same rate
+title: "Ratio and proportion"
+description: "When two quantities grow together at the same rate"
 tags: [arithmetic]
 order: 14
 ---

@@ -1,6 +1,6 @@
 ---
-title: Percentages
-description: Percent means per hundred
+title: "Percentages"
+description: "Percent means per hundred"
 tags: [arithmetic]
 order: 13
 ---

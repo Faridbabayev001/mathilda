@@ -1,6 +1,6 @@
 ---
-title: Rational exponents
-description: Writing roots as fractional powers
+title: "Rational exponents"
+description: "Writing roots as fractional powers"
 tags: [algebra]
 order: 21
 ---

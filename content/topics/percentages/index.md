@@ -1,6 +1,6 @@
 ---
-title: Faiz
-description: Faiz yüzdə bir deməkdir
+title: "Faiz"
+description: "Faiz yüzdə bir deməkdir"
 tags: [hesab]
 order: 13
 ---

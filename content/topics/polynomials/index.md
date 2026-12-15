@@ -1,6 +1,6 @@
 ---
-title: Çoxhədlilər
-description: Dərəcə artdıqca qrafik daha çox dönür
+title: "Çoxhədlilər"
+description: "Dərəcə artdıqca qrafik daha çox dönür"
 tags: [cəbr]
 order: 7
 ---

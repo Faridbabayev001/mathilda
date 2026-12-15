@@ -1,6 +1,6 @@
 ---
-title: Negative numbers
-description: Numbers below zero and the left side of the number line
+title: "Negative numbers"
+description: "Numbers below zero and the left side of the number line"
 tags: [arithmetic]
 order: 15
 ---

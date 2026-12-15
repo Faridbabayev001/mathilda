@@ -1,6 +1,6 @@
 ---
-title: Ədədi silsilə
-description: Gauss pilləkəni düzbucaqlıya çevrilir
+title: "Ədədi silsilə"
+description: "Gauss pilləkəni düzbucaqlıya çevrilir"
 tags: [cəbr]
 order: 25
 ---

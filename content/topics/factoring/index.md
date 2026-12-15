@@ -1,6 +1,6 @@
 ---
-title: Vuruqlara ayırma
-description: Çoxhədlini hasil şəklində yazmaq; düzbucaqlı modeli
+title: "Vuruqlara ayırma"
+description: "Çoxhədlini hasil şəklində yazmaq; düzbucaqlı modeli"
 tags: [cəbr]
 order: 6
 ---

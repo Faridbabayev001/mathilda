@@ -1,6 +1,6 @@
 ---
-title: Nisbət və tənasüb
-description: İki kəmiyyət birlikdə eyni sürətlə böyüyəndə
+title: "Nisbət və tənasüb"
+description: "İki kəmiyyət birlikdə eyni sürətlə böyüyəndə"
 tags: [hesab]
 order: 14
 ---

@@ -1,6 +1,6 @@
 ---
-title: Kvadrat funksiya
-description: y = ax² + bx + c; a, b və c parabolanı necə dəyişir
+title: "Kvadrat funksiya"
+description: "y = ax² + bx + c; a, b və c parabolanı necə dəyişir"
 tags: [cəbr]
 order: 13
 ---

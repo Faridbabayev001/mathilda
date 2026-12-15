@@ -1,6 +1,6 @@
 ---
-title: Cube of a sum
-description: The cube (a+b)³ falls apart into eight blocks
+title: "Cube of a sum"
+description: "The cube (a+b)³ falls apart into eight blocks"
 tags: [algebra]
 order: 5
 ---

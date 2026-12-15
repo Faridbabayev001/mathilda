@@ -1,6 +1,6 @@
 ---
-title: Coordinate plane
-description: Every point has an address made of two numbers
+title: "Coordinate plane"
+description: "Every point has an address made of two numbers"
 tags: [algebra]
 order: 8
 ---

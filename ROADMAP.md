@@ -16,7 +16,7 @@ How to use this list:
 - The **animation idea** is only a suggestion; a better idea is welcome.
 - Missing a topic? Add a row in the right section.
 
-**Progress:** 45 / 152
+**Progress:** 79 / 152
 
 ## Contents
 
@@ -97,40 +97,40 @@ Tag: `həndəsə`
 
 | | Topic | Title (az) | Slug | Animation idea |
 |---|---|---|---|---|
-| ⬜ | Points, lines and rays | Nöqtə, düz xətt, şüa | `points-lines-rays` | a ray grows from its endpoint |
-| ⬜ | Angles | Bucaqlar | `angles` | a ray rotates; the angle is measured |
-| ⬜ | Adjacent and vertical angles | Qonşu və qarşılıqlı bucaqlar | `vertical-angles` | two crossing lines; equal angles light up |
-| ⬜ | Parallel lines and a transversal | Paralel xətlər və kəsən | `parallel-lines` | angles slide along the transversal |
-| ⬜ | Angle sum of a triangle | Üçbucağın bucaqları cəmi | `triangle-angle-sum` | three corners torn off form a straight line |
-| ⬜ | Exterior angle of a triangle | Üçbucağın xarici bucağı | `exterior-angle` | two inner angles fill the outer one |
-| ⬜ | Triangle congruence | Üçbucaqların bərabərliyi | `triangle-congruence` | one triangle moves onto the other |
-| ⬜ | Isosceles triangle | Bərabəryanlı üçbucaq | `isosceles-triangle` | folding along the axis of symmetry |
-| ⬜ | Triangle inequality | Üçbucaq bərabərsizliyi | `triangle-inequality` | sides too short fail to close |
-| ⬜ | Median, altitude and bisector | Median, hündürlük, tənböləni | `triangle-centers` | three lines always meet at one point |
-| ⬜ | Similar triangles | Oxşar üçbucaqlar | `similar-triangles` | scaling from a point |
-| ⬜ | Intercept (Thales') theorem | Fales teoremi | `intercept-theorem` | parallel lines cut equal ratios |
-| ⬜ | Pythagorean theorem | Pifaqor teoremi | `pythagorean-theorem` | squares on the sides; proof by rearrangement |
-| ⬜ | Perimeter and area | Perimetr və sahə | `perimeter-area` | the outline unrolls; the inside fills with unit squares |
-| ⬜ | Area of a parallelogram | Paraleloqramın sahəsi | `parallelogram-area` | a triangle is cut off and slid into a rectangle |
-| ⬜ | Area of a triangle | Üçbucağın sahəsi | `triangle-area` | half of a parallelogram |
-| ⬜ | Area of a trapezoid | Trapesiyanın sahəsi | `trapezoid-area` | two copies form a parallelogram |
-| ⬜ | Quadrilaterals | Dördbucaqlılar | `quadrilaterals` | a square morphs through the family |
-| ⬜ | Angle sum of a polygon | Çoxbucaqlının bucaqları cəmi | `polygon-angle-sum` | the polygon splits into triangles |
-| ⬜ | The circle and π | Çevrə və π | `circle-pi` | the circle unrolls along its diameter: 3.14… |
-| ⬜ | Area of a circle | Dairənin sahəsi | `circle-area` | sectors rearranged into a rectangle |
-| ⬜ | Inscribed angle | Çevrəyə daxil olan bucaq | `inscribed-angle` | the vertex moves; the angle stays the same |
-| ⬜ | Tangent to a circle | Çevrəyə toxunan | `circle-tangent` | a secant turns into a tangent at a right angle |
-| ⬜ | Inscribed and circumscribed circles | Daxilə və xaricə çəkilmiş çevrə | `inscribed-circumscribed` | circles grow from the triangle's centres |
-| ⬜ | Symmetry | Simmetriya | `symmetry` | folding and rotating a shape onto itself |
-| ⬜ | Translation, rotation and reflection | Paralel köçürmə, dönmə, simmetriya | `transformations` | a shape moved by each motion |
-| ⬜ | Distance between two points | İki nöqtə arasındakı məsafə | `distance-formula` | the Pythagorean theorem on a grid |
-| ⬜ | Equation of a circle | Çevrənin tənliyi | `circle-equation` | a point at fixed distance traces the circle |
-| ⬜ | Prism and cylinder | Prizma və silindr | `prism-cylinder` | the net unfolds |
-| ⬜ | Pyramid and cone | Piramida və konus | `pyramid-cone` | three pyramids fill a prism (the 1/3) |
-| ⬜ | Sphere | Kürə | `sphere` | Archimedes: the sphere inside a cylinder |
-| ⬜ | Surface area | Səthin sahəsi | `surface-area` | a solid unfolds into its net |
-| ⬜ | Cavalieri's principle | Kavalyeri prinsipi | `cavalieri-principle` | a stack of coins sheared |
-| ⬜ | Lines and planes in space | Fəzada düz xətt və müstəvi | `lines-planes-space` | a rotating 3D view |
+| ✅ | Points, lines and rays | Nöqtə, düz xətt, şüa | `points-lines-rays` | a ray grows from its endpoint |
+| ✅ | Angles | Bucaqlar | `angles` | a ray rotates; the angle is measured |
+| ✅ | Adjacent and vertical angles | Qonşu və qarşılıqlı bucaqlar | `vertical-angles` | two crossing lines; equal angles light up |
+| ✅ | Parallel lines and a transversal | Paralel xətlər və kəsən | `parallel-lines` | angles slide along the transversal |
+| ✅ | Angle sum of a triangle | Üçbucağın bucaqları cəmi | `triangle-angle-sum` | three corners torn off form a straight line |
+| ✅ | Exterior angle of a triangle | Üçbucağın xarici bucağı | `exterior-angle` | two inner angles fill the outer one |
+| ✅ | Triangle congruence | Üçbucaqların bərabərliyi | `triangle-congruence` | one triangle moves onto the other |
+| ✅ | Isosceles triangle | Bərabəryanlı üçbucaq | `isosceles-triangle` | folding along the axis of symmetry |
+| ✅ | Triangle inequality | Üçbucaq bərabərsizliyi | `triangle-inequality` | sides too short fail to close |
+| ✅ | Median, altitude and bisector | Median, hündürlük, tənböləni | `triangle-centers` | three lines always meet at one point |
+| ✅ | Similar triangles | Oxşar üçbucaqlar | `similar-triangles` | scaling from a point |
+| ✅ | Intercept (Thales') theorem | Fales teoremi | `intercept-theorem` | parallel lines cut equal ratios |
+| ✅ | Pythagorean theorem | Pifaqor teoremi | `pythagorean-theorem` | squares on the sides; proof by rearrangement |
+| ✅ | Perimeter and area | Perimetr və sahə | `perimeter-area` | the outline unrolls; the inside fills with unit squares |
+| ✅ | Area of a parallelogram | Paraleloqramın sahəsi | `parallelogram-area` | a triangle is cut off and slid into a rectangle |
+| ✅ | Area of a triangle | Üçbucağın sahəsi | `triangle-area` | half of a parallelogram |
+| ✅ | Area of a trapezoid | Trapesiyanın sahəsi | `trapezoid-area` | two copies form a parallelogram |
+| ✅ | Quadrilaterals | Dördbucaqlılar | `quadrilaterals` | a square morphs through the family |
+| ✅ | Angle sum of a polygon | Çoxbucaqlının bucaqları cəmi | `polygon-angle-sum` | the polygon splits into triangles |
+| ✅ | The circle and π | Çevrə və π | `circle-pi` | the circle unrolls along its diameter: 3.14… |
+| ✅ | Area of a circle | Dairənin sahəsi | `circle-area` | sectors rearranged into a rectangle |
+| ✅ | Inscribed angle | Çevrəyə daxil olan bucaq | `inscribed-angle` | the vertex moves; the angle stays the same |
+| ✅ | Tangent to a circle | Çevrəyə toxunan | `circle-tangent` | a secant turns into a tangent at a right angle |
+| ✅ | Inscribed and circumscribed circles | Daxilə və xaricə çəkilmiş çevrə | `inscribed-circumscribed` | circles grow from the triangle's centres |
+| ✅ | Symmetry | Simmetriya | `symmetry` | folding and rotating a shape onto itself |
+| ✅ | Translation, rotation and reflection | Paralel köçürmə, dönmə, simmetriya | `transformations` | a shape moved by each motion |
+| ✅ | Distance between two points | İki nöqtə arasındakı məsafə | `distance-formula` | the Pythagorean theorem on a grid |
+| ✅ | Equation of a circle | Çevrənin tənliyi | `circle-equation` | a point at fixed distance traces the circle |
+| ✅ | Prism and cylinder | Prizma və silindr | `prism-cylinder` | the net unfolds |
+| ✅ | Pyramid and cone | Piramida və konus | `pyramid-cone` | three pyramids fill a prism (the 1/3) |
+| ✅ | Sphere | Kürə | `sphere` | Archimedes: the sphere inside a cylinder |
+| ✅ | Surface area | Səthin sahəsi | `surface-area` | a solid unfolds into its net |
+| ✅ | Cavalieri's principle | Kavalyeri prinsipi | `cavalieri-principle` | a stack of coins sheared |
+| ✅ | Lines and planes in space | Fəzada düz xətt və müstəvi | `lines-planes-space` | a rotating 3D view |
 
 ## Trigonometry
 

@@ -1,6 +1,6 @@
 ---
-title: Kvadrat bərabərsizliklər
-description: Parabolanın oxdan yuxarıda qalan hissələri
+title: "Kvadrat bərabərsizliklər"
+description: "Parabolanın oxdan yuxarıda qalan hissələri"
 tags: [cəbr]
 order: 17
 ---

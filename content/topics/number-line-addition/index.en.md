@@ -1,6 +1,6 @@
 ---
-title: Addition and subtraction on the number line
-description: Adding is stepping right, subtracting is stepping left
+title: "Addition and subtraction on the number line"
+description: "Adding is stepping right, subtracting is stepping left"
 tags: [arithmetic]
 order: 2
 ---

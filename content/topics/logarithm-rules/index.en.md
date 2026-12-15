@@ -1,6 +1,6 @@
 ---
-title: Logarithm rules
-description: A product becomes a sum; the slide rule
+title: "Logarithm rules"
+description: "A product becomes a sum; the slide rule"
 tags: [algebra]
 order: 24
 ---

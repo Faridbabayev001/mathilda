@@ -1,6 +1,6 @@
 ---
-title: Inverse function
-description: The mirror image across the line y = x
+title: "Inverse function"
+description: "The mirror image across the line y = x"
 tags: [algebra]
 order: 19
 ---

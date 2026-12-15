@@ -1,6 +1,6 @@
 ---
-title: Adding fractions
-description: First a common denominator, then add
+title: "Adding fractions"
+description: "First a common denominator, then add"
 tags: [arithmetic]
 order: 9
 ---

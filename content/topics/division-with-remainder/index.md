@@ -1,6 +1,6 @@
 ---
-title: Qalıqlı bölmə
-description: Bərabər paylamaq və artıq qalanı görmək
+title: "Qalıqlı bölmə"
+description: "Bərabər paylamaq və artıq qalanı görmək"
 tags: [hesab]
 order: 5
 ---

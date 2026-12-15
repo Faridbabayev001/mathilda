@@ -14,8 +14,8 @@ Looking for something to write? Pick a ⬜ topic from [ROADMAP.md](ROADMAP.md) a
 
    ```md
    ---
-   title: Pifaqor teoremi                 # required
-   description: Qısa bir cümlə            # shown on the card and used by search
+   title: "Pifaqor teoremi"               # required; keep it in quotes
+   description: "Qısa bir cümlə"          # quoted, so a ":" inside cannot break YAML
    tags: [həndəsə]
    order: 1                               # position on the home page (default 0)
    draft: false                           # if true, the site and the renderer skip it

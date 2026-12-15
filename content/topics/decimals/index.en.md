@@ -1,6 +1,6 @@
 ---
-title: Decimals
-description: Tenths, hundredths and the digits after the decimal point
+title: "Decimals"
+description: "Tenths, hundredths and the digits after the decimal point"
 tags: [arithmetic]
 order: 12
 ---

@@ -1,6 +1,6 @@
 ---
-title: Onluq kəsrlər
-description: Onda birlər, yüzdə birlər və vergüldən sonrakı rəqəmlər
+title: "Onluq kəsrlər"
+description: "Onda birlər, yüzdə birlər və vergüldən sonrakı rəqəmlər"
 tags: [hesab]
 order: 12
 ---

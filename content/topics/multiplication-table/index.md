@@ -1,6 +1,6 @@
 ---
-title: Vurma cədvəlinin qanunauyğunluqları
-description: Cədvəlin yarısını bilmək kifayətdir
+title: "Vurma cədvəlinin qanunauyğunluqları"
+description: "Cədvəlin yarısını bilmək kifayətdir"
 tags: [hesab]
 order: 4
 ---

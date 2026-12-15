@@ -1,6 +1,6 @@
 ---
-title: Qüvvət
-description: Eyni ədədin təkrar vurulması
+title: "Qüvvət"
+description: "Eyni ədədin təkrar vurulması"
 tags: [hesab]
 order: 18
 ---

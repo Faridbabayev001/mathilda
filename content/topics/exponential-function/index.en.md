@@ -1,6 +1,6 @@
 ---
-title: Exponential function
-description: How doubling overtakes linear growth
+title: "Exponential function"
+description: "How doubling overtakes linear growth"
 tags: [algebra]
 order: 22
 ---

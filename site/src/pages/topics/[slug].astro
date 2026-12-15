@@ -1,0 +1,16 @@
+---
+import TopicPage from "../../components/TopicPage.astro";
+import { getTopics } from "../../topics";
+
+export async function getStaticPaths() {
+  const items = await getTopics("az");
+  return items.map((item, i) => ({
+    params: { slug: item.slug },
+    props: { item, prev: items[i - 1], next: items[i + 1] },
+  }));
+}
+
+const { item, prev, next } = Astro.props;
+---
+
+<TopicPage item={item} prev={prev} next={next} lang="az" />

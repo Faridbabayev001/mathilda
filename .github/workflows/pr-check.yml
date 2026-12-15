@@ -1,0 +1,79 @@
+name: PR check
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pr-check-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: true
+
+      - name: Python environment
+        run: uv sync --locked
+
+      - name: Validate
+        run: uv run python scripts/render.py --check
+
+      - name: Find changed topics
+        id: changed
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          files=$(git diff --name-only "$BASE_SHA"...HEAD)
+          echo "Changed files:"; echo "$files"
+          if echo "$files" | grep -qE '^(shared/|pyproject\.toml|uv\.lock|scripts/render\.py)'; then
+            # Shared code changed: every topic is affected
+            topics=$(ls -d content/topics/*/ 2>/dev/null | xargs -rn1 basename)
+          else
+            topics=$(echo "$files" | sed -nE 's|^content/topics/([^/]+)/.*|\1|p' | sort -u)
+          fi
+          # Drop deleted topics
+          existing=""
+          for t in $topics; do
+            [ -f "content/topics/$t/index.md" ] && existing="$existing $t"
+          done
+          echo "Topics to render:${existing:- (none)}"
+          echo "topics=$(echo $existing)" >> "$GITHUB_OUTPUT"
+
+      - name: System dependencies (ffmpeg, Cairo/Pango, LaTeX)
+        if: steps.changed.outputs.topics != ''
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            ffmpeg libcairo2-dev libpango1.0-dev \
+            texlive texlive-latex-extra texlive-fonts-extra dvisvgm
+
+      - name: Render changed topics (low quality)
+        if: steps.changed.outputs.topics != ''
+        env:
+          TOPICS: ${{ steps.changed.outputs.topics }}
+        run: |
+          for t in $TOPICS; do
+            uv run python scripts/render.py --topic "$t" --quality l
+          done
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+
+      - name: Build site
+        working-directory: site
+        run: |
+          npm ci
+          npm run build

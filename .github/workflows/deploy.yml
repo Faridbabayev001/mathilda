@@ -1,0 +1,81 @@
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One deploy at a time; never cancel one that is running.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: true
+
+      - name: System dependencies (ffmpeg, Cairo/Pango, LaTeX)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            ffmpeg libcairo2-dev libpango1.0-dev \
+            texlive texlive-latex-extra texlive-fonts-extra dvisvgm
+
+      # render.py skips unchanged scenes using the hashes in manifest.json,
+      # so even an older cache (restore-keys) saves work.
+      - name: Video cache
+        uses: actions/cache@v6
+        with:
+          path: site/public/videos
+          key: videos-h-${{ hashFiles('content/topics/**/scenes.py', 'shared/**') }}
+          restore-keys: |
+            videos-h-
+
+      - name: Python environment
+        run: uv sync --locked
+
+      - name: Render videos
+        run: uv run python scripts/render.py --quality h
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+
+      - id: pages
+        uses: actions/configure-pages@v6
+
+      - name: Build site
+        working-directory: site
+        env:
+          SITE_URL: ${{ steps.pages.outputs.origin }}
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+        run: |
+          npm ci
+          npm run build
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

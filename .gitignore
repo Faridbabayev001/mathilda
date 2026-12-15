@@ -1,0 +1,15 @@
+# Render output
+site/public/videos/
+.manim_tmp/
+media/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Astro / Node
+site/node_modules/
+site/dist/
+site/.astro/
+.taste-skill/

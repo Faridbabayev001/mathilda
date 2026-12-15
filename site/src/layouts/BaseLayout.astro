@@ -1,0 +1,141 @@
+---
+import "katex/dist/katex.min.css";
+import "../styles/global.css";
+import { DEFAULT_LANG, LANGS, OG_LOCALE, langUrl, t, type Lang } from "../i18n";
+import { REPO_URL, SITE_TITLE, url } from "../site";
+
+interface Props {
+  lang: Lang;
+  title?: string;
+  description?: string;
+  /** This page's path in each language it exists in. Missing languages link to their home page. */
+  paths: Partial<Record<Lang, string>>;
+  /** Share image (site URL from url()); defaults to og.png */
+  image?: { src: string; width: number; height: number };
+  /** Share video (site URL), shown by some apps instead of the image */
+  video?: string;
+  /** "article" for topic pages */
+  type?: "website" | "article";
+  /** Structured data (schema.org objects), one <script type="application/ld+json"> each */
+  jsonLd?: object[];
+}
+
+const { lang, title, paths, video, type = "website", jsonLd = [] } = Astro.props;
+const ui = t(lang);
+const description = Astro.props.description ?? ui.siteDescription;
+const pageTitle = title ? `${title} · ${SITE_TITLE}` : SITE_TITLE;
+
+// Absolute URLs: SITE_URL (origin) + a path that already contains the base
+const abs = (p: string) => new URL(p, Astro.site).href;
+const canonical = abs(langUrl(lang, paths[lang] ?? ""));
+const alternates = LANGS.filter((l) => paths[l] !== undefined);
+const xDefault = paths[DEFAULT_LANG] !== undefined ? DEFAULT_LANG : lang;
+const image = Astro.props.image ?? { src: url("og.png"), width: 1200, height: 630 };
+const imageUrl = abs(image.src);
+const ld = (o: object) => JSON.stringify({ "@context": "https://schema.org", ...o }).replace(/</g, "\\u003c");
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="color-scheme" content="light dark" />
+    <title>{pageTitle}</title>
+    <link rel="icon" href={url("favicon.svg")} type="image/svg+xml" />
+    <link rel="canonical" href={canonical} />
+    <link rel="sitemap" href={url("sitemap-index.xml")} />
+
+    <!-- Language versions (including this page itself, as Google expects) -->
+    {alternates.map((l) => <link rel="alternate" hreflang={l} href={abs(langUrl(l, paths[l]))} />)}
+    <link rel="alternate" hreflang="x-default" href={abs(langUrl(xDefault, paths[xDefault]))} />
+
+    <!-- Open Graph: link previews in messengers and social networks -->
+    <meta property="og:site_name" content={SITE_TITLE} />
+    <meta property="og:type" content={type} />
+    <meta property="og:title" content={title ?? SITE_TITLE} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content={OG_LOCALE[lang]} />
+    {alternates.filter((l) => l !== lang).map((l) => <meta property="og:locale:alternate" content={OG_LOCALE[l]} />)}
+    <meta property="og:image" content={imageUrl} />
+    <meta property="og:image:width" content={String(image.width)} />
+    <meta property="og:image:height" content={String(image.height)} />
+    <meta property="og:image:alt" content={title ?? SITE_TITLE} />
+    {video && <meta property="og:video" content={abs(video)} />}
+    {video && <meta property="og:video:type" content="video/mp4" />}
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title ?? SITE_TITLE} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={imageUrl} />
+
+    <!-- Structured data for search engines -->
+    {jsonLd.map((o) => <script type="application/ld+json" set:html={ld(o)} />)}
+    <script is:inline>
+      // Theme: the saved choice, otherwise the system preference.
+      (() => {
+        const saved = localStorage.getItem("theme");
+        const dark = saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+      })();
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href={langUrl(lang)}>
+          <!-- Logo: the summation sign Σ turned 90° clockwise becomes an M -->
+          <svg class="brand__logo" viewBox="5 6 22 20" aria-hidden="true">
+            <path d="M9.5 24H6V8l10 9.5L26 8v16h-3.5" />
+          </svg>
+          {SITE_TITLE}
+        </a>
+        <nav class="site-nav" aria-label="Menu">
+          <a class="nav-home" href={langUrl(lang)}>{ui.navTopics}</a>
+          <a href={REPO_URL} rel="noopener">GitHub</a>
+          <span class="lang-switch">
+            {
+              LANGS.map((l) =>
+                l === lang ? (
+                  <span aria-current="true" title={t(l).langName}>{l.toUpperCase()}</span>
+                ) : (
+                  <a href={langUrl(l, paths[l] ?? "")} hreflang={l} lang={l} title={t(l).langName}>
+                    {l.toUpperCase()}
+                  </a>
+                ),
+              )
+            }
+          </span>
+          <button class="theme-toggle" id="theme-toggle" type="button" aria-label={ui.themeLabel}>
+            <span class="label-dark">{ui.themeDark}</span><span class="label-light">{ui.themeLight}</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        {ui.footerCode} <a href={`${REPO_URL}/blob/main/LICENSE`}>MIT</a>, {ui.footerContent}{" "}
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> {ui.footerLicense}{" "}
+        {ui.footerAnim} <a href="https://www.manim.community/">Manim</a>{ui.footerMade.startsWith(".") ? "" : " "}{ui.footerMade}{" "}
+        <a href={`${REPO_URL}/blob/main/CONTRIBUTING.md`}>{ui.footerAdd}</a>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("theme-toggle")?.addEventListener("click", () => {
+        const root = document.documentElement;
+        const next = root.dataset.theme === "dark" ? "light" : "dark";
+        root.dataset.theme = next;
+        localStorage.setItem("theme", next);
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,25 @@
+---
+// Topic pages for every non-default language: /en/topics/<slug>/, /ru/topics/<slug>/ ...
+import TopicPage from "../../../components/TopicPage.astro";
+import { DEFAULT_LANG, LANGS, type Lang } from "../../../i18n";
+import { getTopics } from "../../../topics";
+
+export async function getStaticPaths() {
+  const paths = [];
+  for (const lang of LANGS.filter((l) => l !== DEFAULT_LANG)) {
+    const items = await getTopics(lang);
+    paths.push(
+      ...items.map((item, i) => ({
+        params: { lang, slug: item.slug },
+        props: { item, prev: items[i - 1], next: items[i + 1] },
+      })),
+    );
+  }
+  return paths;
+}
+
+const lang = Astro.params.lang as Lang;
+const { item, prev, next } = Astro.props;
+---
+
+<TopicPage item={item} prev={prev} next={next} lang={lang} />

@@ -1,0 +1,172 @@
+---
+import { render } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { DEFAULT_LANG, langUrl, t, type Lang } from "../i18n";
+import { clipsOf } from "../media";
+import { REPO_URL, SITE_TITLE } from "../site";
+import type { TopicItem } from "../topics";
+
+interface Props {
+  item: TopicItem;
+  prev?: TopicItem;
+  next?: TopicItem;
+  lang: Lang;
+}
+
+const { item, prev, next, lang } = Astro.props;
+const ui = t(lang);
+const { title, description } = item.entry.data;
+const { Content } = await render(item.entry);
+const file = lang === DEFAULT_LANG ? "index.md" : `index.${lang}.md`;
+const editUrl = `${REPO_URL}/edit/main/content/topics/${item.slug}/${file}`;
+// Language switch: to the same topic where it is translated, otherwise to that language's home page
+const paths = Object.fromEntries(item.langs.map((l) => [l, `topics/${item.slug}/`]));
+
+// SEO: share image/video and structured data
+const abs = (p: string) => new URL(p, Astro.site).href;
+const pageUrl = abs(langUrl(lang, `topics/${item.slug}/`));
+const clips = clipsOf(item.slug, item.entry.body);
+const first = clips.find((c) => c.poster);
+const image = first?.poster ? { src: first.poster, width: 960, height: 540 } : undefined;
+const publisher = { "@type": "Organization", name: SITE_TITLE, url: abs(langUrl(lang)) };
+const jsonLd = [
+  {
+    "@type": "LearningResource",
+    name: title,
+    description,
+    url: pageUrl,
+    inLanguage: lang,
+    learningResourceType: "explanation",
+    about: item.area.name[lang],
+    isAccessibleForFree: true,
+    license: "https://creativecommons.org/licenses/by-sa/4.0/",
+    publisher,
+    ...(image ? { image: abs(image.src) } : {}),
+  },
+  {
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: ui.navTopics, item: abs(langUrl(lang)) },
+      { "@type": "ListItem", position: 2, name: item.area.name[lang], item: abs(langUrl(lang, `#${item.area.id}`)) },
+      { "@type": "ListItem", position: 3, name: title, item: pageUrl },
+    ],
+  },
+  ...clips
+    .filter((c) => c.video && c.poster && c.uploaded)
+    .map((c, i, all) => ({
+      "@type": "VideoObject",
+      name: all.length > 1 ? `${title} (${i + 1})` : title,
+      description: description ?? title,
+      thumbnailUrl: abs(c.poster!),
+      contentUrl: abs(c.video!),
+      uploadDate: c.uploaded,
+      inLanguage: lang,
+      publisher,
+    })),
+];
+---
+
+<BaseLayout
+  lang={lang}
+  title={title}
+  description={description}
+  paths={paths}
+  type="article"
+  image={image}
+  video={first?.video ?? undefined}
+  jsonLd={jsonLd}
+>
+  <article class="topic">
+    <header class="topic-header">
+      <nav class="breadcrumb" aria-label={ui.breadcrumb}>
+        <a href={langUrl(lang)}>{ui.navTopics}</a> › <a href={langUrl(lang, `#${item.area.id}`)}>{item.area.name[lang]}</a>
+      </nav>
+      <h1>{title}</h1>
+      {description && <p class="lead">{description}</p>}
+    </header>
+
+    <div class="prose">
+      <Content />
+    </div>
+
+    <footer class="topic-footer">
+      <a class="edit" href={editUrl} rel="noopener">{ui.edit}</a>
+      <nav class="pager" aria-label={ui.pager}>
+        {
+          prev ? (
+            <a class="prev" href={langUrl(lang, `topics/${prev.slug}/`)}>
+              <small>{ui.prev}</small>
+              <span>{prev.entry.data.title}</span>
+            </a>
+          ) : (
+            <span />
+          )
+        }
+        {
+          next && (
+            <a class="next" href={langUrl(lang, `topics/${next.slug}/`)}>
+              <small>{ui.next}</small>
+              <span>{next.entry.data.title}</span>
+            </a>
+          )
+        }
+      </nav>
+    </footer>
+  </article>
+</BaseLayout>
+
+<script>
+  // Videos play automatically when they scroll into view and pause when they leave; one at a time.
+  // If the user paused a video (click, controls, keyboard), it does not start again by itself.
+  const videos = [...document.querySelectorAll<HTMLVideoElement>(".manim video")];
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const userPaused = new WeakSet<HTMLVideoElement>();
+  const byCode = new WeakSet<HTMLVideoElement>(); // the next play/pause event comes from this script
+
+  function autoPlay(v: HTMLVideoElement) {
+    if (!v.paused) return;
+    byCode.add(v);
+    v.play().catch(() => {
+      byCode.delete(v); // the browser refused: ▶ stays visible and the user can start it
+    });
+  }
+
+  function autoPause(v: HTMLVideoElement) {
+    if (v.paused) return;
+    byCode.add(v);
+    v.pause();
+  }
+
+  for (const v of videos) {
+    const fig = v.closest("figure");
+    fig?.classList.add("is-paused");
+
+    v.addEventListener("play", () => {
+      fig?.classList.remove("is-paused");
+      if (!byCode.delete(v)) userPaused.delete(v); // started by the user
+      for (const other of videos) if (other !== v) autoPause(other);
+    });
+
+    v.addEventListener("pause", () => {
+      fig?.classList.add("is-paused");
+      if (!byCode.delete(v)) userPaused.add(v); // paused by the user
+    });
+  }
+
+  if (!reduced && "IntersectionObserver" in window) {
+    const io = new IntersectionObserver(
+      (entries) => {
+        for (const e of entries) {
+          const v = e.target as HTMLVideoElement;
+          if (e.isIntersecting) {
+            if (!userPaused.has(v)) autoPlay(v);
+          } else {
+            autoPause(v);
+          }
+        }
+      },
+      { threshold: 0.6 },
+    );
+    videos.forEach((v) => io.observe(v));
+  }
+</script>

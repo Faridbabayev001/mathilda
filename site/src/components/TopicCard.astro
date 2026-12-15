@@ -1,0 +1,37 @@
+---
+import { langUrl, t, type Lang } from "../i18n";
+import { clipsOf } from "../media";
+import type { TopicItem } from "../topics";
+
+interface Props {
+  item: TopicItem;
+  lang: Lang;
+}
+
+const { item, lang } = Astro.props;
+const { title, description, tags } = item.entry.data;
+const clips = clipsOf(item.slug, item.entry.body);
+const poster = clips.find((c) => c.poster)?.poster;
+const areaName = item.area.name[lang];
+// Search text (normalised on the client)
+const haystack = [title, description ?? "", tags.join(" "), areaName].join(" ");
+---
+
+<li data-search={haystack}>
+  <a class="card" href={langUrl(lang, `topics/${item.slug}/`)}>
+    {
+      poster ? (
+        <img class="card__thumb" src={poster} alt="" width="960" height="540" loading="lazy" decoding="async" />
+      ) : (
+        <span class="card__thumb" aria-hidden="true" />
+      )
+    }
+    <span class="card__body">
+      <span class="card__title">{title}</span>
+      {description && <span class="card__desc">{description}</span>}
+      <span class="card__meta">
+        {areaName}{clips.length > 0 && ` · ${clips.length} ${t(lang).video}`}
+      </span>
+    </span>
+  </a>
+</li>

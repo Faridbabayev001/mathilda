@@ -1,0 +1,189 @@
+---
+import { AREAS, type Area } from "../areas";
+import TopicCard from "./TopicCard.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { DEFAULT_LANG, LANGS, langUrl, t, type Lang } from "../i18n";
+import { REPO_URL, SITE_TITLE } from "../site";
+import { getTopics, type TopicItem } from "../topics";
+
+interface Props {
+  lang: Lang;
+}
+
+// How many topics per category the "All" view shows
+const PREVIEW = 8;
+
+const { lang } = Astro.props;
+const ui = t(lang);
+const topics = await getTopics(lang);
+const untranslated = lang === DEFAULT_LANG ? 0 : (await getTopics(DEFAULT_LANG)).length - topics.length;
+
+// Categories, in the order of areas.ts; unknown ones last.
+const groups = new Map<string, { area: Area; topics: TopicItem[] }>();
+for (const item of topics) {
+  if (!groups.has(item.area.id)) groups.set(item.area.id, { area: item.area, topics: [] });
+  groups.get(item.area.id)!.topics.push(item);
+}
+const rank = (id: string) => {
+  const i = AREAS.findIndex((a) => a.id === id);
+  return i === -1 ? AREAS.length : i;
+};
+const list = [...groups.values()].sort((a, b) => rank(a.area.id) - rank(b.area.id));
+const strings = { PREVIEW, topicsWord: ui.topicsCount };
+
+// SEO: the site and the list of topics on this page
+const abs = (p: string) => new URL(p, Astro.site).href;
+const jsonLd = [
+  { "@type": "WebSite", name: SITE_TITLE, url: abs(langUrl(lang)), inLanguage: lang, description: ui.siteDescription },
+  {
+    "@type": "ItemList",
+    name: ui.catalogTitle,
+    itemListElement: topics.map((item, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: item.entry.data.title,
+      url: abs(langUrl(lang, `topics/${item.slug}/`)),
+    })),
+  },
+];
+---
+
+<BaseLayout lang={lang} paths={Object.fromEntries(LANGS.map((l) => [l, ""]))} jsonLd={jsonLd}>
+  <div class="container">
+    <section class="intro">
+      <h1>{ui.catalogTitle}</h1>
+      <p>{ui.catalogIntro}</p>
+
+      <form class="search" role="search" onsubmit="return false">
+        <label for="q" class="visually-hidden">{ui.searchLabel}</label>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path>
+        </svg>
+        <input id="q" type="search" placeholder={ui.searchPlaceholder} autocomplete="off" />
+      </form>
+
+      <nav class="chips" aria-label={ui.categories}>
+        <button type="button" class="chip" data-cat="" aria-pressed="true">
+          {ui.all} <span class="chip__n">{topics.length}</span>
+        </button>
+        {
+          list.map(({ area, topics: items }) => (
+            <button type="button" class="chip" data-cat={area.id} aria-pressed="false">
+              {area.name[lang]} <span class="chip__n">{items.length}</span>
+            </button>
+          ))
+        }
+      </nav>
+    </section>
+
+    {
+      untranslated > 0 && (
+        <p class="notice">
+          {untranslated} {ui.untranslated} <a href={langUrl(DEFAULT_LANG)}>{ui.untranslatedLink}</a>.
+        </p>
+      )
+    }
+
+    <p class="results-status" id="status" aria-live="polite">{topics.length} {ui.topicsCount}</p>
+
+    {
+      list.map(({ area, topics: items }) => (
+        <section class="group" data-group={area.id}>
+          <div class="group__head">
+            <h2>{area.name[lang]}</h2>
+            {items.length > PREVIEW && (
+              <button type="button" class="more" data-more={area.id}>
+                {ui.seeAll} ({items.length}) →
+              </button>
+            )}
+          </div>
+          <ul class="cards">
+            {items.map((item) => (
+              <TopicCard item={item} lang={lang} />
+            ))}
+          </ul>
+        </section>
+      ))
+    }
+
+    <p class="empty" id="empty" hidden>
+      {ui.nothingFound} <a href={`${REPO_URL}/blob/main/CONTRIBUTING.md`}>{ui.how}</a>
+    </p>
+  </div>
+</BaseLayout>
+
+<script define:vars={{ strings }}>
+  const { PREVIEW, topicsWord } = strings;
+  // Folds Azerbaijani letters so that typing "toreme" finds "törəmə" (and ё to е for Russian).
+  const fold = (s) =>
+    s
+      .toLocaleLowerCase("az")
+      .replace(/ə/g, "e")
+      .replace(/ı/g, "i")
+      .replace(/ö/g, "o")
+      .replace(/ü/g, "u")
+      .replace(/ş/g, "s")
+      .replace(/ç/g, "c")
+      .replace(/ğ/g, "g")
+      .replace(/ё/g, "е")
+      .normalize("NFD")
+      .replace(/[̀-ͯ]/g, "");
+
+  const input = document.getElementById("q");
+  const status = document.getElementById("status");
+  const empty = document.getElementById("empty");
+  const chips = [...document.querySelectorAll(".chip")];
+  const groups = [...document.querySelectorAll("[data-group]")].map((el) => ({
+    el,
+    id: el.dataset.group,
+    more: el.querySelector(".more"),
+    rows: [...el.querySelectorAll("li[data-search]")].map((li) => ({ li, text: fold(li.dataset.search || "") })),
+  }));
+  const validIds = new Set(groups.map((g) => g.id));
+  let category = "";
+
+  function apply() {
+    const terms = fold(input.value).split(/\s+/).filter(Boolean);
+    // Only in the "All" view with an empty search: show the first PREVIEW topics per category
+    const preview = !category && terms.length === 0;
+    let shown = 0;
+    for (const g of groups) {
+      const catOk = !category || g.id === category;
+      let matched = 0;
+      for (const r of g.rows) {
+        const ok = catOk && terms.every((t) => r.text.includes(t));
+        if (ok) matched++;
+        r.li.hidden = !ok || (preview && matched > PREVIEW);
+      }
+      g.el.hidden = matched === 0;
+      if (g.more) g.more.hidden = !preview;
+      shown += matched;
+    }
+    chips.forEach((c) => c.setAttribute("aria-pressed", String((c.dataset.cat || "") === category)));
+    status.textContent = `${shown} ${topicsWord}`;
+    empty.hidden = shown > 0;
+  }
+
+  function setCategory(id, push = true) {
+    category = validIds.has(id) ? id : "";
+    if (push) history.replaceState(null, "", category ? `#${category}` : location.pathname + location.search);
+    apply();
+  }
+
+  chips.forEach((c) => c.addEventListener("click", () => setCategory(c.dataset.cat || "")));
+  document.querySelectorAll(".more").forEach((b) =>
+    b.addEventListener("click", () => {
+      setCategory(b.dataset.more);
+      window.scrollTo({ top: 0 });
+    }),
+  );
+  input.addEventListener("input", apply);
+  input.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      input.value = "";
+      apply();
+    }
+  });
+  window.addEventListener("hashchange", () => setCategory(decodeURIComponent(location.hash.slice(1)), false));
+  setCategory(decodeURIComponent(location.hash.slice(1)), false);
+</script>

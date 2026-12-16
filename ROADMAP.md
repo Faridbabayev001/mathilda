@@ -16,7 +16,7 @@ How to use this list:
 - The **animation idea** is only a suggestion; a better idea is welcome.
 - Missing a topic? Add a row in the right section.
 
-**Progress:** 125 / 152
+**Progress:** 134 / 152
 
 ## Contents
 
@@ -212,15 +212,15 @@ Tag: `ədədlər nəzəriyyəsi`
 
 | | Topic | Title (az) | Slug | Animation idea |
 |---|---|---|---|---|
-| ⬜ | Divisibility rules | Bölünmə əlamətləri | `divisibility-rules` | why the digit sum works for 3 and 9 |
-| ⬜ | Prime numbers | Sadə ədədlər | `prime-numbers` | the sieve of Eratosthenes |
-| ⬜ | Prime factorization | Sadə vuruqlara ayırma | `prime-factorization` | a factor tree |
-| ⬜ | GCD and LCM | ƏBOB və ƏKOB | `gcd-lcm` | rhythms that meet; a rectangle tiled by squares |
-| ⬜ | Euclidean algorithm | Evklid alqoritmi | `euclidean-algorithm` | cutting the largest squares off a rectangle |
-| ⬜ | Infinitely many primes | Sadə ədədlərin sonsuzluğu | `infinite-primes` | Euclid's proof step by step |
-| ⬜ | √2 is irrational | √2 irrasional ədəddir | `sqrt2-irrational` | the diagonal of the unit square |
-| ⬜ | Number bases | Say sistemləri | `number-bases` | counting in binary with on/off lights |
-| ⬜ | Modular arithmetic | Qalıqlar arifmetikası | `modular-arithmetic` | numbers wrap around a clock |
+| ✅ | Divisibility rules | Bölünmə əlamətləri | `divisibility-rules` | why the digit sum works for 3 and 9 |
+| ✅ | Prime numbers | Sadə ədədlər | `prime-numbers` | the sieve of Eratosthenes |
+| ✅ | Prime factorization | Sadə vuruqlara ayırma | `prime-factorization` | a factor tree |
+| ✅ | GCD and LCM | ƏBOB və ƏKOB | `gcd-lcm` | rhythms that meet; a rectangle tiled by squares |
+| ✅ | Euclidean algorithm | Evklid alqoritmi | `euclidean-algorithm` | cutting the largest squares off a rectangle |
+| ✅ | Infinitely many primes | Sadə ədədlərin sonsuzluğu | `infinite-primes` | Euclid's proof step by step |
+| ✅ | √2 is irrational | √2 irrasional ədəddir | `sqrt2-irrational` | the diagonal of the unit square |
+| ✅ | Number bases | Say sistemləri | `number-bases` | counting in binary with on/off lights |
+| ✅ | Modular arithmetic | Qalıqlar arifmetikası | `modular-arithmetic` | numbers wrap around a clock |
 
 ## Discrete mathematics
 

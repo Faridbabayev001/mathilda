@@ -16,7 +16,7 @@ How to use this list:
 - The **animation idea** is only a suggestion; a better idea is welcome.
 - Missing a topic? Add a row in the right section.
 
-**Progress:** 134 / 152
+**Progress:** 142 / 152
 
 ## Contents
 
@@ -228,14 +228,14 @@ Tag: `diskret riyaziyyat`
 
 | | Topic | Title (az) | Slug | Animation idea |
 |---|---|---|---|---|
-| ⬜ | Sets and Venn diagrams | Çoxluqlar və Venn diaqramları | `sets-venn` | union, intersection and difference light up |
-| ⬜ | Counting principle | Hasil qaydası | `counting-principle` | a tree of choices branching |
-| ⬜ | Permutations | Yerdəyişmələr | `permutations` | n! orderings of coloured balls |
-| ⬜ | Combinations | Kombinasiyalar | `combinations` | choosing ignores order: groups merge |
-| ⬜ | Pascal's triangle and the binomial theorem | Paskal üçbucağı və Nyuton binomu | `pascal-binomial` | paths down a grid; (a+b)ⁿ coefficients |
-| ⬜ | Mathematical induction | Riyazi induksiya | `induction` | falling dominoes |
-| ⬜ | Logic | Məntiq | `logic` | truth tables lighting up |
-| ⬜ | Graphs | Qraflar | `graphs-intro` | the bridges of Königsberg |
+| ✅ | Sets and Venn diagrams | Çoxluqlar və Venn diaqramları | `sets-venn` | union, intersection and difference light up |
+| ✅ | Counting principle | Hasil qaydası | `counting-principle` | a tree of choices branching |
+| ✅ | Permutations | Yerdəyişmələr | `permutations` | n! orderings of coloured balls |
+| ✅ | Combinations | Kombinasiyalar | `combinations` | choosing ignores order: groups merge |
+| ✅ | Pascal's triangle and the binomial theorem | Paskal üçbucağı və Nyuton binomu | `pascal-binomial` | paths down a grid; (a+b)ⁿ coefficients |
+| ✅ | Mathematical induction | Riyazi induksiya | `induction` | falling dominoes |
+| ✅ | Logic | Məntiq | `logic` | truth tables lighting up |
+| ✅ | Graphs | Qraflar | `graphs-intro` | the bridges of Königsberg |
 
 ## Complex numbers
 

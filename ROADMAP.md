@@ -16,7 +16,7 @@ How to use this list:
 - The **animation idea** is only a suggestion; a better idea is welcome.
 - Missing a topic? Add a row in the right section.
 
-**Progress:** 142 / 152
+**Progress:** 149 / 152
 
 ## Contents
 
@@ -243,13 +243,13 @@ Tag: `kompleks ədədlər`
 
 | | Topic | Title (az) | Slug | Animation idea |
 |---|---|---|---|---|
-| ⬜ | The imaginary unit | Xəyali vahid | `imaginary-unit` | a number whose square is −1 |
-| ⬜ | The complex plane | Kompleks müstəvi | `complex-plane` | a + bi as a point |
-| ⬜ | Adding complex numbers | Kompleks ədədlərin toplanması | `complex-addition` | adding arrows |
-| ⬜ | Multiplication as rotation | Vurma fırlanma kimi | `complex-multiplication` | multiplying by i turns the plane by 90° |
-| ⬜ | Trigonometric form | Triqonometrik şəkil | `complex-polar` | length and angle; angles add when multiplying |
-| ⬜ | Euler's formula | Eyler düsturu | `euler-formula` | e^{iθ} walks around the unit circle |
-| ⬜ | Roots of unity | Vahidin kökləri | `roots-of-unity` | a regular polygon on the circle |
+| ✅ | The imaginary unit | Xəyali vahid | `imaginary-unit` | a number whose square is −1 |
+| ✅ | The complex plane | Kompleks müstəvi | `complex-plane` | a + bi as a point |
+| ✅ | Adding complex numbers | Kompleks ədədlərin toplanması | `complex-addition` | adding arrows |
+| ✅ | Multiplication as rotation | Vurma fırlanma kimi | `complex-multiplication` | multiplying by i turns the plane by 90° |
+| ✅ | Trigonometric form | Triqonometrik şəkil | `complex-polar` | length and angle; angles add when multiplying |
+| ✅ | Euler's formula | Eyler düsturu | `euler-formula` | e^{iθ} walks around the unit circle |
+| ✅ | Roots of unity | Vahidin kökləri | `roots-of-unity` | a regular polygon on the circle |
 
 ## Differential equations
 

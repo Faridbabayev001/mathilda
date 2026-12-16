@@ -16,7 +16,7 @@ How to use this list:
 - The **animation idea** is only a suggestion; a better idea is welcome.
 - Missing a topic? Add a row in the right section.
 
-**Progress:** 109 / 152
+**Progress:** 116 / 152
 
 ## Contents
 
@@ -182,13 +182,13 @@ Tag: `xətti cəbr`
 
 | | Topic | Title (az) | Slug | Animation idea |
 |---|---|---|---|---|
-| ⬜ | Vectors | Vektorlar | `vectors` | arrows with length and direction |
-| ⬜ | Adding vectors | Vektorların toplanması | `vector-addition` | the triangle and parallelogram rules |
-| ⬜ | Multiplying a vector by a number | Vektorun ədədə vurulması | `scalar-multiplication` | an arrow stretches and flips |
-| ⬜ | Vectors in coordinates | Koordinatlarda vektor | `vector-coordinates` | an arrow split into x and y steps |
-| ⬜ | Dot product | Skalyar hasil | `dot-product` | projection of one arrow on another |
-| ⬜ | Matrices as transformations | Matris çevirmə kimi | `matrix-transformation` | the whole grid warps |
-| ⬜ | Determinant | Determinant | `determinant` | how much the transformation scales area |
+| ✅ | Vectors | Vektorlar | `vectors` | arrows with length and direction |
+| ✅ | Adding vectors | Vektorların toplanması | `vector-addition` | the triangle and parallelogram rules |
+| ✅ | Multiplying a vector by a number | Vektorun ədədə vurulması | `scalar-multiplication` | an arrow stretches and flips |
+| ✅ | Vectors in coordinates | Koordinatlarda vektor | `vector-coordinates` | an arrow split into x and y steps |
+| ✅ | Dot product | Skalyar hasil | `dot-product` | projection of one arrow on another |
+| ✅ | Matrices as transformations | Matris çevirmə kimi | `matrix-transformation` | the whole grid warps |
+| ✅ | Determinant | Determinant | `determinant` | how much the transformation scales area |
 
 ## Probability and statistics
 

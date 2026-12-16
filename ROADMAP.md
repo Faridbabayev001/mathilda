@@ -16,7 +16,7 @@ How to use this list:
 - The **animation idea** is only a suggestion; a better idea is welcome.
 - Missing a topic? Add a row in the right section.
 
-**Progress:** 92 / 152
+**Progress:** 109 / 152
 
 ## Contents
 
@@ -158,23 +158,23 @@ Tag: `analiz`
 
 | | Topic | Title (az) | Slug | Animation idea |
 |---|---|---|---|---|
-| ⬜ | Limit of a sequence | Ardıcıllığın limiti | `sequence-limit` | the terms pile up inside an ε-band |
-| ⬜ | Limit of a function | Funksiyanın limiti | `function-limit` | f(x) approaches as x approaches |
-| ⬜ | Continuity | Kəsilməzlik | `continuity` | a graph drawn without lifting the pen; jumps and holes |
-| ⬜ | Intuition for the derivative | Törəmə intuisiyası | `derivative-intuition` | a secant turns into the tangent; the slope function |
-| ⬜ | Derivative rules | Törəmənin qaydaları | `derivative-rules` | (x²)′ = 2x from a growing square |
-| ⬜ | Product rule | Hasilin törəməsi | `product-rule` | a rectangle grows two thin strips |
-| ⬜ | Chain rule | Mürəkkəb funksiyanın törəməsi | `chain-rule` | rates multiply, like gears |
-| ⬜ | Equation of the tangent line | Toxunanın tənliyi | `tangent-line` | the line that best matches the curve near a point |
-| ⬜ | Monotonicity and extrema | Monotonluq və ekstremumlar | `extrema` | the sign of f′ decides up or down |
-| ⬜ | Concavity and the second derivative | Qabarıqlıq və ikinci törəmə | `concavity` | the tangent turning left or right |
-| ⬜ | Optimization | Ən böyük və ən kiçik qiymət | `optimization` | a box folded from a sheet; its volume curve |
-| ⬜ | The number e | e ədədi | `number-e` | compound interest with ever more steps |
-| ⬜ | Antiderivative | İbtidai funksiya | `antiderivative` | a family of curves with the same slopes |
-| ⬜ | Definite integral | Müəyyən inteqral | `definite-integral` | Riemann rectangles grow thinner |
-| ⬜ | Fundamental theorem of calculus | Nyuton–Leybnis düsturu | `fundamental-theorem` | the area grows at the rate of the height |
-| ⬜ | Area between curves | Əyrilər arasındakı sahə | `area-between-curves` | vertical strips between two graphs |
-| ⬜ | Volume of revolution | Fırlanma cisminin həcmi | `volume-of-revolution` | a curve spins into a solid |
+| ✅ | Limit of a sequence | Ardıcıllığın limiti | `sequence-limit` | the terms pile up inside an ε-band |
+| ✅ | Limit of a function | Funksiyanın limiti | `function-limit` | f(x) approaches as x approaches |
+| ✅ | Continuity | Kəsilməzlik | `continuity` | a graph drawn without lifting the pen; jumps and holes |
+| ✅ | Intuition for the derivative | Törəmə intuisiyası | `derivative-intuition` | a secant turns into the tangent; the slope function |
+| ✅ | Derivative rules | Törəmənin qaydaları | `derivative-rules` | (x²)′ = 2x from a growing square |
+| ✅ | Product rule | Hasilin törəməsi | `product-rule` | a rectangle grows two thin strips |
+| ✅ | Chain rule | Mürəkkəb funksiyanın törəməsi | `chain-rule` | rates multiply, like gears |
+| ✅ | Equation of the tangent line | Toxunanın tənliyi | `tangent-line` | the line that best matches the curve near a point |
+| ✅ | Monotonicity and extrema | Monotonluq və ekstremumlar | `extrema` | the sign of f′ decides up or down |
+| ✅ | Concavity and the second derivative | Qabarıqlıq və ikinci törəmə | `concavity` | the tangent turning left or right |
+| ✅ | Optimization | Ən böyük və ən kiçik qiymət | `optimization` | a box folded from a sheet; its volume curve |
+| ✅ | The number e | e ədədi | `number-e` | compound interest with ever more steps |
+| ✅ | Antiderivative | İbtidai funksiya | `antiderivative` | a family of curves with the same slopes |
+| ✅ | Definite integral | Müəyyən inteqral | `definite-integral` | Riemann rectangles grow thinner |
+| ✅ | Fundamental theorem of calculus | Nyuton–Leybnis düsturu | `fundamental-theorem` | the area grows at the rate of the height |
+| ✅ | Area between curves | Əyrilər arasındakı sahə | `area-between-curves` | vertical strips between two graphs |
+| ✅ | Volume of revolution | Fırlanma cisminin həcmi | `volume-of-revolution` | a curve spins into a solid |
 
 ## Linear algebra (vectors)
 

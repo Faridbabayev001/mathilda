@@ -16,7 +16,7 @@ How to use this list:
 - The **animation idea** is only a suggestion; a better idea is welcome.
 - Missing a topic? Add a row in the right section.
 
-**Progress:** 116 / 152
+**Progress:** 125 / 152
 
 ## Contents
 
@@ -196,15 +196,15 @@ Tag: `ehtimal`
 
 | | Topic | Title (az) | Slug | Animation idea |
 |---|---|---|---|---|
-| ⬜ | Mean, median and mode | Orta qiymət, median, moda | `mean-median-mode` | the mean as a balance point |
-| ⬜ | Charts and diagrams | Diaqramlar | `charts` | the same data as bars, a pie and a line |
-| ⬜ | Spread and variance | Dispersiya | `variance` | points spread out around the mean |
-| ⬜ | What is probability | Ehtimal nədir | `probability-intro` | coin flips settle towards 1/2 |
-| ⬜ | Classical probability | Klassik ehtimal | `classical-probability` | the 6×6 grid of two dice |
-| ⬜ | Independent events | Asılı olmayan hadisələr | `independent-events` | a tree diagram; probabilities multiply |
-| ⬜ | Conditional probability | Şərti ehtimal | `conditional-probability` | an area model narrows to the given part |
-| ⬜ | Law of large numbers | Böyük ədədlər qanunu | `law-of-large-numbers` | the running average flattens out |
-| ⬜ | Normal distribution | Normal paylanma | `normal-distribution` | a Galton board fills a bell curve |
+| ✅ | Mean, median and mode | Orta qiymət, median, moda | `mean-median-mode` | the mean as a balance point |
+| ✅ | Charts and diagrams | Diaqramlar | `charts` | the same data as bars, a pie and a line |
+| ✅ | Spread and variance | Dispersiya | `variance` | points spread out around the mean |
+| ✅ | What is probability | Ehtimal nədir | `probability-intro` | coin flips settle towards 1/2 |
+| ✅ | Classical probability | Klassik ehtimal | `classical-probability` | the 6×6 grid of two dice |
+| ✅ | Independent events | Asılı olmayan hadisələr | `independent-events` | a tree diagram; probabilities multiply |
+| ✅ | Conditional probability | Şərti ehtimal | `conditional-probability` | an area model narrows to the given part |
+| ✅ | Law of large numbers | Böyük ədədlər qanunu | `law-of-large-numbers` | the running average flattens out |
+| ✅ | Normal distribution | Normal paylanma | `normal-distribution` | a Galton board fills a bell curve |
 
 ## Number theory
 

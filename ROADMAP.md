@@ -16,7 +16,7 @@ How to use this list:
 - The **animation idea** is only a suggestion; a better idea is welcome.
 - Missing a topic? Add a row in the right section.
 
-**Progress:** 149 / 152
+**Progress:** 152 / 152
 
 ## Contents
 
@@ -257,6 +257,6 @@ Tag: `diferensial tənliklər`
 
 | | Topic | Title (az) | Slug | Animation idea |
 |---|---|---|---|---|
-| ⬜ | What is a differential equation | Diferensial tənlik nədir | `ode-intro` | a slope field and the curves that follow it |
-| ⬜ | Exponential growth and decay | Eksponensial artım və sönmə | `exponential-growth` | the rate proportional to the amount |
-| ⬜ | Harmonic oscillator | Harmonik ossilyator | `harmonic-oscillator` | a spring and its sine wave |
+| ✅ | What is a differential equation | Diferensial tənlik nədir | `ode-intro` | a slope field and the curves that follow it |
+| ✅ | Exponential growth and decay | Eksponensial artım və sönmə | `exponential-growth` | the rate proportional to the amount |
+| ✅ | Harmonic oscillator | Harmonik ossilyator | `harmonic-oscillator` | a spring and its sine wave |

@@ -16,7 +16,7 @@ How to use this list:
 - The **animation idea** is only a suggestion; a better idea is welcome.
 - Missing a topic? Add a row in the right section.
 
-**Progress:** 79 / 152
+**Progress:** 92 / 152
 
 ## Contents
 
@@ -138,19 +138,19 @@ Tag: `triqonometriya`
 
 | | Topic | Title (az) | Slug | Animation idea |
 |---|---|---|---|---|
-| ⬜ | Sine, cosine and tangent in a right triangle | Düzbucaqlı üçbucaqda sin, cos, tg | `trig-ratios` | the ratios stay fixed as the triangle scales |
-| ⬜ | Unit circle | Vahid çevrə | `unit-circle` | a point rotates; sin and cos are its projections |
-| ⬜ | Radians | Radian | `radians` | the radius wrapped around the circle |
-| ⬜ | Graphs of sine and cosine | Sinus və kosinusun qrafiki | `sine-graph` | the unit circle unrolls into a wave |
-| ⬜ | Tangent function | Tangens funksiyası | `tangent-graph` | the slope of the radius; asymptotes |
-| ⬜ | Pythagorean identity | Əsas triqonometrik eynilik | `pythagorean-identity` | sin² + cos² = 1 on the unit circle |
-| ⬜ | Addition formulas | Toplama düsturları | `trig-addition` | a geometric proof with two rotations |
-| ⬜ | Double-angle formulas | İkiqat bucaq düsturları | `double-angle` | the addition formula with equal angles |
-| ⬜ | Law of sines | Sinuslar teoremi | `law-of-sines` | the circumscribed circle |
-| ⬜ | Law of cosines | Kosinuslar teoremi | `law-of-cosines` | the Pythagorean theorem with a correction term |
-| ⬜ | Trigonometric equations | Triqonometrik tənliklər | `trig-equations` | a horizontal line cuts the wave infinitely often |
-| ⬜ | Inverse trigonometric functions | Tərs triqonometrik funksiyalar | `inverse-trig` | a restricted wave reflected across y = x |
-| ⬜ | Harmonic oscillations | Harmonik rəqslər | `sine-transformations` | amplitude, period and phase reshape the wave |
+| ✅ | Sine, cosine and tangent in a right triangle | Düzbucaqlı üçbucaqda sin, cos, tg | `trig-ratios` | the ratios stay fixed as the triangle scales |
+| ✅ | Unit circle | Vahid çevrə | `unit-circle` | a point rotates; sin and cos are its projections |
+| ✅ | Radians | Radian | `radians` | the radius wrapped around the circle |
+| ✅ | Graphs of sine and cosine | Sinus və kosinusun qrafiki | `sine-graph` | the unit circle unrolls into a wave |
+| ✅ | Tangent function | Tangens funksiyası | `tangent-graph` | the slope of the radius; asymptotes |
+| ✅ | Pythagorean identity | Əsas triqonometrik eynilik | `pythagorean-identity` | sin² + cos² = 1 on the unit circle |
+| ✅ | Addition formulas | Toplama düsturları | `trig-addition` | a geometric proof with two rotations |
+| ✅ | Double-angle formulas | İkiqat bucaq düsturları | `double-angle` | the addition formula with equal angles |
+| ✅ | Law of sines | Sinuslar teoremi | `law-of-sines` | the circumscribed circle |
+| ✅ | Law of cosines | Kosinuslar teoremi | `law-of-cosines` | the Pythagorean theorem with a correction term |
+| ✅ | Trigonometric equations | Triqonometrik tənliklər | `trig-equations` | a horizontal line cuts the wave infinitely often |
+| ✅ | Inverse trigonometric functions | Tərs triqonometrik funksiyalar | `inverse-trig` | a restricted wave reflected across y = x |
+| ✅ | Harmonic oscillations | Harmonik rəqslər | `sine-transformations` | amplitude, period and phase reshape the wave |
 
 ## Calculus
 

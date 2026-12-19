@@ -51,7 +51,7 @@ export default defineConfig({
   trailingSlash: "ignore",
   integrations: [
     // sitemap-index.xml with hreflang links between the language versions of each page
-    sitemap({ i18n: { defaultLocale: "az", locales: { az: "az", en: "en", ru: "ru" } } }),
+    sitemap({ i18n: { defaultLocale: "az", locales: { az: "az", en: "en", ru: "ru", tr: "tr" } } }),
     watchVideos,
   ],
   markdown: {

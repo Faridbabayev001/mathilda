@@ -1,15 +1,15 @@
 // Languages and interface strings. The default language is Azerbaijani and has no URL prefix:
-//   az: /topics/<slug>/      en: /en/topics/<slug>/      ru: /ru/topics/<slug>/
+//   az: /topics/<slug>/   en: /en/topics/<slug>/   ru: /ru/topics/<slug>/   tr: /tr/topics/<slug>/
 // To add a language: add it to LANGS, add a dictionary to UI and category names to areas.ts.
 // The src/pages/[lang]/ routes pick it up automatically.
 import { url } from "./site";
 
-export const LANGS = ["az", "en", "ru"] as const;
+export const LANGS = ["az", "en", "ru", "tr"] as const;
 export type Lang = (typeof LANGS)[number];
 export const DEFAULT_LANG: Lang = "az";
 
 /** Open Graph locale for each language */
-export const OG_LOCALE: Record<Lang, string> = { az: "az_AZ", en: "en_US", ru: "ru_RU" };
+export const OG_LOCALE: Record<Lang, string> = { az: "az_AZ", en: "en_US", ru: "ru_RU", tr: "tr_TR" };
 
 export const UI = {
   az: {
@@ -107,6 +107,38 @@ export const UI = {
     footerAnim: "Анимации сделаны с помощью",
     footerMade: ".",
     footerAdd: "Добавить тему",
+  },
+  tr: {
+    langName: "Türkçe",
+    siteDescription: "Matematik konularının animasyonlarla anlatımı",
+    navTopics: "Konular",
+    themeDark: "Koyu",
+    themeLight: "Açık",
+    themeLabel: "Temayı değiştir",
+    catalogTitle: "Matematik konuları",
+    catalogIntro: "Kısa açıklamalar, formüller ve animasyonlar.",
+    searchLabel: "Konu ara",
+    searchPlaceholder: "Konu ara, örneğin: türev",
+    all: "Tümü",
+    categories: "Kategoriler",
+    topicsCount: "konu",
+    video: "video",
+    seeAll: "Tümünü gör",
+    nothingFound: "Hiçbir şey bulunamadı. Bu konuyu kendiniz ekleyebilirsiniz:",
+    how: "nasıl?",
+    untranslated: "konu henüz Türkçeye çevrilmedi.",
+    untranslatedLink: "Azerbaycanca okuyun",
+    breadcrumb: "Gezinti",
+    pager: "Konular arasında geçiş",
+    prev: "← Önceki",
+    next: "Sonraki →",
+    edit: "GitHub'da düzenle",
+    footerCode: "Kod",
+    footerContent: "içerik",
+    footerLicense: "lisansıyla.",
+    footerAnim: "Animasyonlar",
+    footerMade: "ile hazırlandı.",
+    footerAdd: "Konu ekle",
   },
 } satisfies Record<Lang, Record<string, string>>;
 

@@ -12,6 +12,7 @@ const MESSAGES = {
   az: { animation: "Animasiya", noVideo: "Brauzeriniz video elementini dəstəkləmir.", notRendered: "Video hələ render olunmayıb: " },
   en: { animation: "Animation", noVideo: "Your browser does not support video.", notRendered: "Video not rendered yet: " },
   ru: { animation: "Анимация", noVideo: "Ваш браузер не поддерживает видео.", notRendered: "Видео ещё не отрендерено: " },
+  tr: { animation: "Animasyon", noVideo: "Tarayıcınız video öğesini desteklemiyor.", notRendered: "Video henüz oluşturulmadı: " },
 };
 
 /** Gets the topic slug from the Markdown file path: .../content/topics/<slug>/index.md */

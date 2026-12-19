@@ -9,8 +9,8 @@ The logo is the summation sign **Σ** turned 90° clockwise, which becomes an **
 Mathilda is an open-source project that explains math topics with short texts, formulas and animations.
 
 - Each topic is written in Markdown: `content/topics/<slug>/index.md` (Azerbaijani), with optional
-  translations in `index.en.md` and `index.ru.md`. The site serves Azerbaijani at `/`, English at `/en/`
-  and Russian at `/ru/`.
+  translations in `index.en.md`, `index.ru.md` and `index.tr.md`. The site serves Azerbaijani at `/`, English at
+  `/en/`, Russian at `/ru/` and Turkish at `/tr/`.
 - Animations are written in Python with [Manim Community Edition](https://www.manim.community/) (`scenes.py`).
   Videos contain no words (only numbers, formulas and graphics), so the same video serves every language.
 - `scripts/render.py` finds the `::manim{scene="..."}` blocks in the md files and renders the videos.
@@ -81,7 +81,7 @@ from the md files are deleted automatically.
 ## Structure
 
 ```
-content/topics/<slug>/   index.md (+ index.en.md, index.ru.md) + scenes.py (one folder per topic)
+content/topics/<slug>/   index.md (+ index.en.md, index.ru.md, index.tr.md) + scenes.py (one folder per topic)
 shared/                  shared colours and helpers (from shared.style import *)
 scripts/render.py        md -> video pipeline
 site/                    Astro site

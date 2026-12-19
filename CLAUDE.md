@@ -8,14 +8,14 @@ Move on to the next stage only once the previous one works.
 
 An open-source project that explains math topics with animated videos.
 
-- Each topic's explanation is written in a **Markdown** file (`index.md`; optional translations `index.en.md`, `index.ru.md`).
+- Each topic's explanation is written in a **Markdown** file (`index.md`; optional translations `index.en.md`, `index.ru.md`, `index.tr.md`).
 - The animations for that topic are written in Python with **Manim Community Edition** (`scenes.py`).
 - A script reads the md files, finds the scenes they need and renders them as videos.
 - A static site built with **Astro** parses the md files. It renders formulas with KaTeX and turns
   `::manim{scene="..."}` lines into `<video>` elements.
 - GitHub Actions renders the videos and deploys the site to GitHub Pages.
-- The site's default language is Azerbaijani (`/`); the additional languages are English (`/en/`) and
-  Russian (`/ru/`). Translation is optional: if `index.<lang>.md` is missing, the topic is not listed in that
+- The site's default language is Azerbaijani (`/`); the additional languages are English (`/en/`),
+  Russian (`/ru/`) and Turkish (`/tr/`). Translation is optional: if `index.<lang>.md` is missing, the topic is not listed in that
   language and its Azerbaijani version is linked instead.
   Code, file names, identifiers, code comments and project docs are in English.
 - Videos contain **no words**: only numbers, formulas (MathTex) and graphics. The explanation in words lives
@@ -49,6 +49,7 @@ mathilda/
 │           ├── index.md       # Azerbaijani (required)
 │           ├── index.en.md    # English (optional)
 │           ├── index.ru.md    # Russian (optional)
+│           ├── index.tr.md    # Turkish (optional)
 │           └── scenes.py
 ├── shared/                    # Python package: shared style and helpers
 │   ├── __init__.py
@@ -71,7 +72,7 @@ mathilda/
 │       ├── styles/global.css
 │       └── pages/
 │           ├── index.astro, topics/[slug].astro                # Azerbaijani (no prefix)
-│           └── [lang]/index.astro, [lang]/topics/[slug].astro  # every other language (en, ru)
+│           └── [lang]/index.astro, [lang]/topics/[slug].astro  # every other language (en, ru, tr)
 └── .github/
     └── workflows/
         ├── deploy.yml         # main branch: render (h) + build + deploy
@@ -104,7 +105,7 @@ Rules:
 - A video block stands on its own line: `::manim{scene="PascalCaseName"}`.
 - The scene name must exist in the same folder's `scenes.py` as `class <Name>(Scene)`
   (ThreeDScene, MovingCameraScene etc. are accepted too).
-- A translation (`index.en.md`, `index.ru.md`) has the same frontmatter fields and the same `::manim` lines;
+- A translation (`index.en.md`, `index.ru.md`, `index.tr.md`) has the same frontmatter fields and the same `::manim` lines;
   the category always comes from `index.md`.
 
 ### 4.2 `content/topics/<slug>/scenes.py`
@@ -188,7 +189,7 @@ Pages and design:
   "Edit on GitHub" link to the right language file. Videos autoplay muted when scrolled into view, pause when
   they leave, play one at a time, loop, and stay paused once the user pauses them; no autoplay with
   `prefers-reduced-motion`.
-- `BaseLayout.astro`: KaTeX CSS, `lang` per page, simple header/footer, language switch AZ · EN · RU
+- `BaseLayout.astro`: KaTeX CSS, `lang` per page, simple header/footer, language switch AZ · EN · RU · TR
   (to the same topic when translated, otherwise to that language's home page), `hreflang` links, light/dark theme.
 - Adding a language: `LANGS` + `UI` in `i18n.ts`, names in `areas.ts`, `MESSAGES` in `remark-manim.mjs`.
 - SEO lives in `BaseLayout.astro`, so every page gets it automatically: canonical, `hreflang` for each existing
@@ -216,7 +217,7 @@ Pages and design:
 ### 5.5 Content
 
 The topic list lives in `ROADMAP.md` (grouped by category, no school grades). Every topic is written in all
-three languages (`index.md`, `index.en.md`, `index.ru.md`) with 1–2 wordless scenes of 10–20 seconds that use
+four languages (`index.md`, `index.en.md`, `index.ru.md`, `index.tr.md`) with 1–2 wordless scenes of 10–20 seconds that use
 `shared/style.py`. Mark a topic ✅ in `ROADMAP.md` once it is published. Decimals in videos use a comma (`0{,}37`).
 
 ### 5.6 Documentation

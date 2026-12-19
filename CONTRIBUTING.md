@@ -67,14 +67,15 @@ Looking for something to write? Pick a ⬜ topic from [ROADMAP.md](ROADMAP.md) a
 
 ## Translating (optional)
 
-The site is in Azerbaijani (`/`), English (`/en/`) and Russian (`/ru/`). Azerbaijani is the main language:
-every topic needs an `index.md`. To translate a topic, add `index.en.md` or `index.ru.md` to the same folder:
+The site is in Azerbaijani (`/`), English (`/en/`), Russian (`/ru/`) and Turkish (`/tr/`). Azerbaijani is the main language:
+every topic needs an `index.md`. To translate a topic, add `index.en.md`, `index.ru.md` or `index.tr.md` to the same folder:
 
 ```
 content/topics/pythagorean-theorem/
 ├── index.md       # Azerbaijani (required)
 ├── index.en.md    # English (optional)
 ├── index.ru.md    # Russian (optional)
+├── index.tr.md    # Turkish (optional)
 └── scenes.py      # videos are shared
 ```
 
@@ -100,7 +101,7 @@ The `site/src/pages/[lang]/` routes and `render.py` pick the language up automat
 | Topic folder (slug) | kebab-case, English | `derivative-intuition` |
 | Scene class | PascalCase, English | `SecantToTangent` |
 | Code, variables, file names, comments | English | `grid_lines`, `scenes.py` |
-| Content (md text) | Azerbaijani in `index.md`, translations in `index.en.md`, `index.ru.md` | `Yerdəyişmə ilə isbat` |
+| Content (md text) | Azerbaijani in `index.md`, translations in `index.en.md`, `index.ru.md`, `index.tr.md` | `Yerdəyişmə ilə isbat` |
 
 A scene class must derive from `Scene` or one of its variants (`ThreeDScene`, `MovingCameraScene`, ...).
 
